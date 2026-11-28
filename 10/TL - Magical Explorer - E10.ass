@@ -1,0 +1,354 @@
+[Script Info]
+Title: pn-SomeSubs - Magical Explorer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.709
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,28,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: TopLeft,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,7,20,20,23,1
+Style: TopCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: TopRight,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,9,20,20,23,1
+Style: CenterLeft,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,4,20,20,23,1
+Style: CenterCenter,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,5,20,20,23,1
+Style: CenterRight,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,6,20,20,23,1
+Style: BottomLeft,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,1,20,20,23,1
+Style: BottomCenter,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,16,1
+Style: BottomRight,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,3,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.00,BottomCenter,,0,0,0,,{\fs20\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} KaranlıkPaşa\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Mitos\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:08.08,0:00:09.67,BottomCenter,,0,0,0,,{\pos(323.333,306)}Gölge Harabeleri.
+Dialogue: 0,0:00:10.67,0:00:14.50,BottomCenter,,0,0,0,,{\i1}Burada diğer zindanları temizlemeyi{\i0}\N{\i1}çok kolaylaştıran bir eşya var.{\i0}
+Dialogue: 0,0:00:15.25,0:00:19.00,BottomCenter,,0,0,0,,{\i1}Ancak onu elde etme şartları{\i0}\N{\i1}fazlasıyla berbat.{\i0}
+Dialogue: 0,0:00:23.25,0:00:24.92,BottomCenter,,0,0,0,,O da ne?
+Dialogue: 0,0:00:25.50,0:00:27.63,BottomCenter,,0,0,0,,Gerçekten var olduğunu sanmıyordum.
+Dialogue: 0,0:00:28.21,0:00:32.13,BottomCenter,,0,0,0,,Şöyle yazıyor: "Bir valkürün bedenini\Nkoruyan son kalkandan,
+Dialogue: 0,0:00:32.21,0:00:35.21,BottomCenter,,0,0,0,,Kullanılmış üç parça sunun."
+Dialogue: 0,0:00:35.29,0:00:36.71,BottomCenter,,0,0,0,,Bu ne anlama geliyor acaba?
+Dialogue: 0,0:00:37.92,0:00:41.54,BottomCenter,,0,0,0,,Bir kadının kullandığı üç kalkanı\Nsunmamız mı gerekiyor yani?
+Dialogue: 0,0:00:42.04,0:00:45.17,BottomCenter,,0,0,0,,Şey, bunu söylemesi biraz zor ama,
+Dialogue: 0,0:00:45.25,0:00:48.88,BottomCenter,,0,0,0,,Üç tane kullanılmış iç çamaşırı\Nsunarak,
+Dialogue: 0,0:00:48.96,0:00:51.96,BottomCenter,,0,0,0,,İlerleyebiliyormuşuz, araştırmalara\Ngöre öyleymiş.
+Dialogue: 0,0:00:53.46,0:00:56.67,BottomCenter,,0,0,0,,Benim suçum değil, lütfen bana inan!
+Dialogue: 0,0:00:56.75,0:00:58.63,BottomCenter,,0,0,0,,Hepsi zindanın suçu!
+Dialogue: 0,0:00:59.13,0:01:01.17,BottomCenter,,0,0,0,,{\i1}MagiEx bir eroge olduğu için,{\i0}
+Dialogue: 0,0:01:01.25,0:01:05.00,BottomCenter,,0,0,0,,{\i1}İstediğin her kızı iç çamaşırını{\i0}\N{\i1}sunmaya mecbur bırakan bu düzeneği,{\i0}
+Dialogue: 0,0:01:05.08,0:01:08.38,BottomCenter,,0,0,0,,{\i1}Efsane bir kurgu sanmıştım.{\i0}
+Dialogue: 0,0:01:08.96,0:01:10.38,BottomCenter,,0,0,0,,Aptal! Sapık!
+Dialogue: 0,0:01:10.46,0:01:13.88,BottomCenter,,0,0,0,,{\i1}Ama bunu gerçek hayatta yapmak,{\i0}
+Dialogue: 0,0:01:16.13,0:01:19.13,BottomCenter,,0,0,0,,Ben kendiminkini sunmaktan çekinmem.
+Dialogue: 0,0:01:19.67,0:01:21.63,BottomCenter,,0,0,0,,- Ama,\N- Ama ne?
+Dialogue: 0,0:01:22.00,0:01:27.83,BottomCenter,,0,0,0,,- Sizin de iç çamaşırınızı sunmanız\Nmümkün olmaz mıydı?\N- Ha?
+Dialogue: 0,0:01:28.42,0:01:32.21,BottomCenter,,0,0,0,,Bakın Efendim, yüzünüz oldukça\Nnarin ve kadınsı.
+Dialogue: 0,0:01:33.04,0:01:37.58,BottomCenter,,0,0,0,,Göz, burun, ağız, kulak ve yüz hattınızı\Ndeğiştirip saçınızı da yaparsak,
+Dialogue: 0,0:01:37.67,0:01:39.96,BottomCenter,,0,0,0,,Bambaşka bir insan oluyor zaten.
+Dialogue: 0,0:01:40.79,0:01:41.79,BottomCenter,,0,0,0,,Lütfen endişelenmeyin.
+Dialogue: 0,0:01:41.88,0:01:43.29,BottomCenter,,0,0,0,,Ben de sizinle birlikte sunacağım.
+Dialogue: 0,0:01:43.38,0:01:44.50,BottomCenter,,0,0,0,,Hadi hemen çıkaralım.
+Dialogue: 0,0:01:44.58,0:01:47.96,BottomCenter,,0,0,0,,İyi de, bir valküre ait olması\Ngerektiği şartı var.
+Dialogue: 0,0:01:48.25,0:01:49.92,BottomCenter,,0,0,0,,Hiç denediniz mi?
+Dialogue: 0,0:01:55.21,0:01:59.08,BottomCenter,,0,0,0,,Üç tane dediğine göre,\Nbir tane daha lazım.
+Dialogue: 0,0:02:06.25,0:02:07.75,BottomCenter,,0,0,0,,Bu da ne?
+Dialogue: 0,0:02:08.75,0:02:12.75,BottomCenter,,0,0,0,,{\i1}Geri vermeye niyetlendiğim o seksi{\i0}\N{\i1}siyah iç çamaşırı!{\i0}
+Dialogue: 0,0:02:13.50,0:02:15.83,BottomCenter,,0,0,0,,Bu sizin iç çamaşırınız mı?
+Dialogue: 0,0:02:15.92,0:02:18.25,BottomCenter,,0,0,0,,Hayır, Claris'e ait.
+Dialogue: 0,0:02:18.71,0:02:21.96,BottomCenter,,0,0,0,,Peki onun iç çamaşırının sizde\Nne işi var acaba?
+Dialogue: 0,0:02:38.96,0:02:40.13,BottomCenter,,0,0,0,,Dalga mı geçiyorsun ya.
+Dialogue: 0,0:02:40.92,0:02:43.29,BottomCenter,,0,0,0,,Benimki kaideye geri indi,
+Dialogue: 0,0:02:43.38,0:02:46.71,BottomCenter,,0,0,0,,Zaten yanımda her zaman yedek\Ntaşıdığım için sorun yok.
+Dialogue: 0,0:02:46.79,0:02:48.38,BottomCenter,,0,0,0,,Taşıyor musun?
+Dialogue: 0,0:02:48.46,0:02:52.17,BottomCenter,,0,0,0,,Claris-sama'nınki neden hiçbir\Ntepki vermedi acaba?
+Dialogue: 0,0:02:52.25,0:02:55.63,BottomCenter,,0,0,0,,Doğru ya. Seninki parladı,\Nbenimkiyse yandı.
+Dialogue: 0,0:02:56.54,0:02:58.54,BottomCenter,,0,0,0,,- Acaba,\N- Yeni çıkarılmış mı olmaları gerekiyor?
+Dialogue: 0,0:02:59.21,0:03:01.42,BottomCenter,,0,0,0,,Kesinlikle o!
+Dialogue: 0,0:03:05.00,0:03:07.92,BottomCenter,,0,0,0,,Peki ne yapmamızı önerirsiniz?
+Dialogue: 0,0:03:08.00,0:03:10.50,BottomCenter,,0,0,0,,Önce herkesin programına bakalım,
+Dialogue: 0,0:03:10.58,0:03:13.92,BottomCenter,,0,0,0,,Sonra müsait olanların önünde yerlere\Nkapanıp merhamet dileyelim.
+Dialogue: 0,0:03:14.00,0:03:16.42,BottomCenter,,0,0,0,,Başka çare yok gibi görünüyor.
+Dialogue: 0,0:03:16.50,0:03:18.79,BottomCenter,,0,0,0,,{\i1}Anlaşılan yerlere{\i0}\N{\i1}kapanmam gerekecek.{\i0}
+Dialogue: 0,0:04:55.00,0:04:57.00,BottomCenter,,0,0,0,,{\i1}Sadece üç kişiyi toplayabildim.{\i0}
+Dialogue: 0,0:04:57.54,0:05:02.71,BottomCenter,,0,0,0,,{\i1}Claris-san, Marino-san ve Ruija Hoca{\i0}\N{\i1}meşgul oldukları için gelemedi.{\i0}
+Dialogue: 0,0:05:03.96,0:05:05.92,BottomCenter,,0,0,0,,Hatsumi-sama'nın geleceğini hiç\Nbeklemezdim doğrusu.
+Dialogue: 0,0:05:06.00,0:05:08.50,BottomCenter,,0,0,0,,{\i1}Hakikaten, ablamın burada olması tuhaf.{\i0}
+Dialogue: 0,0:05:08.58,0:05:09.63,BottomCenter,,0,0,0,,{\i1}İşi ne oldu acaba?{\i0}
+Dialogue: 0,0:05:09.71,0:05:11.88,BottomCenter,,0,0,0,,Başını kaldır lütfen, Takioto.
+Dialogue: 0,0:05:12.38,0:05:16.04,BottomCenter,,0,0,0,,Böyle bir konuda yalan söyleyecek\Nbiri olmadığını biliyorum.
+Dialogue: 0,0:05:16.13,0:05:17.21,BottomCenter,,0,0,0,,O yüzden,
+Dialogue: 0,0:05:18.38,0:05:19.96,BottomCenter,,0,0,0,,Yani,
+Dialogue: 0,0:05:20.04,0:05:24.96,BottomCenter,,0,0,0,,Biraz utanç verici ama benim\Ngösterişsiz olan işini görecekse,
+Dialogue: 0,0:05:25.04,0:05:26.54,BottomCenter,,0,0,0,,Alabilirsin.
+Dialogue: 0,0:05:26.63,0:05:27.83,BottomCenter,,0,0,0,,Senpai.
+Dialogue: 0,0:05:27.92,0:05:29.75,BottomCenter,,0,0,0,,Sakın bakma!
+Dialogue: 0,0:05:31.79,0:05:37.83,BottomCenter,,0,0,0,,Kousuke. Ben de böyle bir durumda\Ntuhaf bir şaka yapacağını sanmıyorum.
+Dialogue: 0,0:05:38.29,0:05:42.79,BottomCenter,,0,0,0,,Üstelik şimdiye kadar beni\Nhep sen kurtardın.
+Dialogue: 0,0:05:42.88,0:05:46.96,BottomCenter,,0,0,0,,O yüzden borcumu ödemek,\Nsana faydalı olmak istiyorum.
+Dialogue: 0,0:05:47.04,0:05:51.04,BottomCenter,,0,0,0,,Bundan sonra da bir şey olursa\Nbana gelmeni istiyorum.
+Dialogue: 0,0:05:52.67,0:05:55.71,BottomCenter,,0,0,0,,Gerçi bu cidden biraz\Nutanç verici ama,
+Dialogue: 0,0:05:55.79,0:06:00.88,BottomCenter,,0,0,0,,Senin için kaç tane iç çamaşırı\Nolsa vermekten çekinmem.
+Dialogue: 0,0:06:00.96,0:06:03.63,BottomCenter,,0,0,0,,- Teşekkürler, Ludie.
+Dialogue: 0,0:06:06.71,0:06:08.17,BottomCenter,,0,0,0,,Kousuke, al bakalım.
+Dialogue: 0,0:06:10.54,0:06:12.21,BottomCenter,,0,0,0,,Ha? Ne?
+Dialogue: 0,0:06:12.29,0:06:13.58,BottomCenter,,0,0,0,,{\i1}Dur bir dakika. Çoktan çıkarmış mı?{\i0}
+Dialogue: 0,0:06:13.67,0:06:15.88,BottomCenter,,0,0,0,,{\i1}Ne ara vakit buldu ki?{\i0}
+Dialogue: 0,0:06:15.96,0:06:19.38,BottomCenter,,0,0,0,,{\i1}Üstelik hafif bir sıcaklık{\i0}\N{\i1}da yayıyor,{\i0}
+Dialogue: 0,0:06:19.46,0:06:21.25,BottomCenter,,0,0,0,,{\i1}Bana öyle geliyor sanacak{\i0}\N{\i1}kadar hafif bir sıcaklık.{\i0}
+Dialogue: 0,0:06:21.33,0:06:22.42,BottomCenter,,0,0,0,,{\i1}Şey,{\i0}
+Dialogue: 0,0:06:22.50,0:06:23.83,BottomCenter,,0,0,0,,Abla, bunlar,
+Dialogue: 0,0:06:23.92,0:06:25.83,BottomCenter,,0,0,0,,Bir tuhaf, çok havadar hissediyorum.
+Dialogue: 0,0:06:25.92,0:06:26.96,BottomCenter,,0,0,0,,Değişik bir hismiş.
+Dialogue: 0,0:06:27.04,0:06:28.04,BottomCenter,,0,0,0,,Neden şimdiden çıkardın?!
+Dialogue: 0,0:06:28.13,0:06:29.42,BottomCenter,,0,0,0,,Lütfen hemen geri giy!
+Dialogue: 0,0:06:31.75,0:06:34.54,BottomCenter,,0,0,0,,Görünüşe göre bana ihtiyaç\Nkalmayacak.
+Dialogue: 0,0:06:40.92,0:06:42.88,BottomCenter,,0,0,0,,Gerçekten çıkarmamız gerekiyor, değil mi?
+Dialogue: 0,0:06:42.96,0:06:44.83,BottomCenter,,0,0,0,,Biraz gerildim doğrusu.
+Dialogue: 0,0:06:44.92,0:06:47.17,BottomCenter,,0,0,0,,Sadece ilk anı utanç verici.
+Dialogue: 0,0:06:47.25,0:06:48.63,BottomCenter,,0,0,0,,Efendim.
+Dialogue: 0,0:06:49.13,0:06:50.54,BottomCenter,,0,0,0,,Özür dilemem gerekiyor.
+Dialogue: 0,0:06:50.63,0:06:54.79,BottomCenter,,0,0,0,,Normalde iç çamaşırımı ilk\Nsunan kişi ben olmalıydım.
+Dialogue: 0,0:06:55.46,0:06:56.79,BottomCenter,,0,0,0,,Buyurun, o yüzden.
+Dialogue: 0,0:06:56.88,0:06:59.25,BottomCenter,,0,0,0,,Buna gerek yok ki ama.
+Dialogue: 0,0:07:01.58,0:07:03.17,BottomCenter,,0,0,0,,Ne yapacağım ben bununla?
+Dialogue: 0,0:07:03.25,0:07:08.38,BottomCenter,,0,0,0,,Size olan sadakatimden emin\Nolmanızı istedim sadece.
+Dialogue: 0,0:07:08.46,0:07:09.67,BottomCenter,,0,0,0,,Hepsi bu.
+Dialogue: 0,0:07:09.75,0:07:12.58,BottomCenter,,0,0,0,,Tamam. Gayet net anladım!
+Dialogue: 0,0:07:12.92,0:07:15.46,BottomCenter,,0,0,0,,Claris-sama'nınki hâlâ\Nsizde duruyor, değil mi?
+Dialogue: 0,0:07:16.08,0:07:17.29,BottomCenter,,0,0,0,,{\i1}Nereden bildi?!{\i0}
+Dialogue: 0,0:07:17.38,0:07:19.04,BottomCenter,,0,0,0,,İstiyorsunuz, değil mi?
+Dialogue: 0,0:07:19.13,0:07:21.25,BottomCenter,,0,0,0,,Benimki özellikle çok kalitelidir.
+Dialogue: 0,0:07:21.33,0:07:23.25,BottomCenter,,0,0,0,,Başınıza geçirirseniz savunmanız artar.
+Dialogue: 0,0:07:23.33,0:07:25.29,BottomCenter,,0,0,0,,Bir iç çamaşırında savunma\Nistatistiğine ihtiyacım yok!
+Dialogue: 0,0:07:25.38,0:07:27.92,BottomCenter,,0,0,0,,Üstelik bir kez bile başıma\Ngeçirmeyi düşünmedim!
+Dialogue: 0,0:07:28.88,0:07:32.33,BottomCenter,,0,0,0,,O halde lütfen uğurlu tılsım sayıp\Nbenimkini de yanınızda tutun.
+Dialogue: 0,0:07:32.83,0:07:36.50,BottomCenter,,0,0,0,,Ya da tek dışarıda bırakılan kişi\Nolmak canımı sıktı desem yeterlidir.
+Dialogue: 0,0:07:36.79,0:07:39.75,BottomCenter,,0,0,0,,Bir nevi yenilmiş gibi\Nhissettirdi bana.
+Dialogue: 0,0:07:41.25,0:07:43.96,BottomCenter,,0,0,0,,{\i1}Yarışma falan yapmıyorduk ki.{\i0}
+Dialogue: 0,0:07:52.54,0:07:54.25,BottomCenter,,0,0,0,,Başlayalım.
+Dialogue: 0,0:08:00.29,0:08:04.00,BottomCenter,,0,0,0,,{\i1}Bir valkürün kullandığı son kalkan,{\i0}
+Dialogue: 0,0:08:07.58,0:08:09.67,BottomCenter,,0,0,0,,{\i1}Mesafeli, ağırbaşlı ve cesur,{\i0}
+Dialogue: 0,0:08:09.75,0:08:12.58,BottomCenter,,0,0,0,,{\i1}Ama özünde narin ve{\i0}\N{\i1}sıcaklık izleri taşıyor.{\i0}
+Dialogue: 0,0:08:12.67,0:08:16.00,BottomCenter,,0,0,0,,{\i1}Donmuş tundrada yiğitçe açan{\i0}\N{\i1}tek bir çiçek misali.{\i0}
+Dialogue: 0,0:08:16.08,0:08:17.79,BottomCenter,,0,0,0,,Neden açıldı bu?!
+Dialogue: 0,0:08:17.88,0:08:19.79,BottomCenter,,0,0,0,,{\i1}Sade ve asil olmasının yanı sıra,{\i0}
+Dialogue: 0,0:08:19.88,0:08:21.33,BottomCenter,,0,0,0,,{\i1}Hafif bir tedirginlik de seziliyor.{\i0}
+Dialogue: 0,0:08:21.42,0:08:23.29,BottomCenter,,0,0,0,,{\i1}Klasik ve tartışmasız en iyisi!{\i0}
+Dialogue: 0,0:08:25.13,0:08:27.13,BottomCenter,,0,0,0,,{\i1}Doğrudan bakmak bile saygısızlık gibi,{\i0}
+Dialogue: 0,0:08:27.21,0:08:29.25,BottomCenter,,0,0,0,,{\i1}Varlığı başlı başına yüce.{\i0}
+Dialogue: 0,0:08:29.33,0:08:32.33,BottomCenter,,0,0,0,,{\i1}Her şeyin son durağı{\i0}\N{\i1}yaşamın gizemidir,{\i0}
+Dialogue: 0,0:08:32.42,0:08:34.50,BottomCenter,,0,0,0,,{\i1}Ve bu şaheser tam orada duruyor!{\i0}
+Dialogue: 0,0:08:39.04,0:08:40.71,BottomCenter,,0,0,0,,Işınlanma büyü çemberine benziyor.
+Dialogue: 0,0:08:40.79,0:08:42.79,BottomCenter,,0,0,0,,Artık ilerleyebiliriz.
+Dialogue: 0,0:08:45.42,0:08:47.46,BottomCenter,,0,0,0,,Hepinize çok teşekkürler!
+Dialogue: 0,0:08:51.38,0:08:53.29,BottomCenter,,0,0,0,,{\i1}Sapık muamelesi görmeyi{\i0}\N{\i1}göze almıştım ama,{\i0}
+Dialogue: 0,0:08:53.38,0:08:54.38,BottomCenter,,0,0,0,,{\i1}İyi ki buraya gelmişim.{\i0}
+Dialogue: 0,0:08:54.46,0:08:56.58,BottomCenter,,0,0,0,,{\i1}O ödülü ne olursa olsun,{\i0}
+Dialogue: 0,0:08:58.46,0:08:59.75,BottomCenter,,0,0,0,,Görünmez bir duvar mı?
+Dialogue: 0,0:08:59.83,0:09:02.08,BottomCenter,,0,0,0,,İçeri giremiyoruz. Ne yapacağız?
+Dialogue: 0,0:09:04.29,0:09:06.46,BottomCenter,,0,0,0,,Nasıl oldu da sadece sen\Niçeri girebildin?
+Dialogue: 0,0:09:09.00,0:09:12.29,BottomCenter,,0,0,0,,Şöyle yazıyor: "Buradan öteye\Nyalnızca korumasız valkürler,
+Dialogue: 0,0:09:12.38,0:09:17.17,BottomCenter,,0,0,0,,Ve savunmasız olanlar kralın\Nodasına geçebilir."
+Dialogue: 0,0:09:17.25,0:09:18.46,BottomCenter,,0,0,0,,Korumasız mı?
+Dialogue: 0,0:09:18.54,0:09:21.63,BottomCenter,,0,0,0,,Tüm silahlarımızı bırakmamız\Nmı gerekiyor yani?
+Dialogue: 0,0:09:23.67,0:09:25.67,BottomCenter,,0,0,0,,- Abla, sen şey,\N- Yedek iç çamaşırı giydin, değil mi?
+Dialogue: 0,0:09:25.75,0:09:26.92,BottomCenter,,0,0,0,,Giymedim.
+Dialogue: 0,0:09:30.04,0:09:31.50,BottomCenter,,0,0,0,,{\i1}Ciddi olamazsın?!{\i0}
+Dialogue: 0,0:09:31.58,0:09:35.08,BottomCenter,,0,0,0,,{\i1}Oyunda bundan hiç bahsetmedikleri{\i0}\N{\i1}için bilmiyordum!{\i0}
+Dialogue: 0,0:09:35.46,0:09:38.13,BottomCenter,,0,0,0,,{\i1}Daha da önemlisi,{\i0}\N{\i1}neden giymemiş ki?!{\i0}
+Dialogue: 0,0:09:38.88,0:09:42.04,BottomCenter,,0,0,0,,Şey, bu sadece bir varsayım ama,
+Dialogue: 0,0:09:42.58,0:09:43.67,BottomCenter,,0,0,0,,Sanırım bu zindanda,
+Dialogue: 0,0:09:43.75,0:09:45.67,BottomCenter,,0,0,0,,Kralın odasına ulaşamıyorsun,
+Dialogue: 0,0:09:45.75,0:09:47.71,BottomCenter,,0,0,0,,Eğer iç çamaşırı giyiyorsan?
+Dialogue: 0,0:09:47.79,0:09:49.92,BottomCenter,,0,0,0,,- Dalga mı geçiyorsun?!\N- Yine mi soyunmamızı istiyorsun?!
+Dialogue: 0,0:09:50.00,0:09:51.58,BottomCenter,,0,0,0,,Çok özür dilerim!
+Dialogue: 0,0:09:51.67,0:09:52.75,BottomCenter,,0,0,0,,Merak etmeyin.
+Dialogue: 0,0:09:52.83,0:09:54.38,BottomCenter,,0,0,0,,Siz çok güçlüsünüz.
+Dialogue: 0,0:09:54.46,0:09:56.71,BottomCenter,,0,0,0,,İç çamaşırsız da gayet iyi\Nsavaşabilirsiniz.
+Dialogue: 0,0:09:58.29,0:10:02.04,BottomCenter,,0,0,0,,Efendim, siz de çabucak savunmasız\Nhale gelin o zaman.
+Dialogue: 0,0:10:08.00,0:10:11.63,BottomCenter,,0,0,0,,Lütfen tetikte olun, bu merdivenlerde\Nde tuzaklar var.
+Dialogue: 0,0:10:12.33,0:10:13.71,BottomCenter,,0,0,0,,Anlaşıldı.
+Dialogue: 0,0:10:15.04,0:10:16.88,BottomCenter,,0,0,0,,Sen varsan endişelenecek hiçbir\Nşeyimiz yok, Nanami.
+Dialogue: 0,0:10:18.13,0:10:21.13,BottomCenter,,0,0,0,,- Haklısın.\N- Çok naziksiniz.
+Dialogue: 0,0:10:21.21,0:10:25.04,BottomCenter,,0,0,0,,Ama canavarları tespit edemiyorum,\No yüzden beni fazla büyütmeyin lütfen.
+Dialogue: 0,0:10:25.79,0:10:27.79,BottomCenter,,0,0,0,,{\i1}Gerçekten giymiyorlar demek.{\i0}
+Dialogue: 0,0:10:29.96,0:10:32.00,BottomCenter,,0,0,0,,Rüzgar Kesişi!
+Dialogue: 0,0:10:40.67,0:10:42.38,BottomCenter,,0,0,0,,Hepsi bu kadar mıydı?
+Dialogue: 0,0:10:42.46,0:10:44.71,BottomCenter,,0,0,0,,Ludie, bayağı güçlenmişsin.
+Dialogue: 0,0:10:44.79,0:10:46.42,BottomCenter,,0,0,0,,Her gün çalışmamın karşılığını aldım.
+Dialogue: 0,0:10:48.46,0:10:50.38,BottomCenter,,0,0,0,,Kousuke, sen de biraz yardım etsen ya.
+Dialogue: 0,0:10:50.92,0:10:53.50,BottomCenter,,0,0,0,,Savaş tecrübesi kazanmak için\Niyi bir fırsat değil mi?
+Dialogue: 0,0:10:53.58,0:10:55.29,BottomCenter,,0,0,0,,Öyle ama,
+Dialogue: 0,0:10:58.92,0:11:01.42,BottomCenter,,0,0,0,,Manam tamamen bitti.
+Dialogue: 0,0:11:15.21,0:11:16.71,BottomCenter,,0,0,0,,Bu kadarı yeter, değil mi?
+Dialogue: 0,0:11:17.38,0:11:19.83,BottomCenter,,0,0,0,,Evet. Teşekkürler.
+Dialogue: 0,0:11:20.54,0:11:21.96,BottomCenter,,0,0,0,,İyi misin?
+Dialogue: 0,0:11:22.54,0:11:26.42,BottomCenter,,0,0,0,,Bağış Büyün gerçekten çok işe yarıyor.
+Dialogue: 0,0:11:26.71,0:11:28.33,BottomCenter,,0,0,0,,Mananı sonuna kadar harcarsan,
+Dialogue: 0,0:11:28.42,0:11:29.83,BottomCenter,,0,0,0,,Mana kapasiten artar.
+Dialogue: 0,0:11:29.92,0:11:33.04,BottomCenter,,0,0,0,,Ben de sana sürekli mana takviyesi\Nyaptığım sürece,
+Dialogue: 0,0:11:33.13,0:11:34.29,BottomCenter,,0,0,0,,İstediğin kadar büyü kullanabilirsin.
+Dialogue: 0,0:11:34.63,0:11:36.96,BottomCenter,,0,0,0,,{\i1}Dürüst olmak gerekirse bu{\i0}\N{\i1}pek çok açıdan sakıncalı.{\i0}
+Dialogue: 0,0:11:39.04,0:11:42.08,BottomCenter,,0,0,0,,Abla, neredeyse hiç büyü kullanmadın ha?
+Dialogue: 0,0:11:42.17,0:11:46.50,BottomCenter,,0,0,0,,İkiniz de Yukine-senpai'yi örnek alıp\Nbiraz dinlenseniz iyi olur,
+Dialogue: 0,0:12:06.88,0:12:08.42,BottomCenter,,0,0,0,,{\i1}Neden su büyüsü?{\i0}
+Dialogue: 0,0:12:08.50,0:12:09.96,BottomCenter,,0,0,0,,{\i1}Zayıf elementleri o değil ki.{\i0}
+Dialogue: 0,0:12:10.04,0:12:11.25,BottomCenter,,0,0,0,,Takioto!
+Dialogue: 0,0:12:16.04,0:12:18.25,BottomCenter,,0,0,0,,Demek kralın odası burası!
+Dialogue: 0,0:12:23.75,0:12:25.13,BottomCenter,,0,0,0,,O da ne?
+Dialogue: 0,0:12:47.13,0:12:48.88,BottomCenter,,0,0,0,,Herkes yanıma yaklaşsın!
+Dialogue: 0,0:12:51.08,0:12:55.75,BottomCenter,,0,0,0,,- Kusura bakma ama gözlerini\Nkapatabilir misin, Takioto?\N- Ha?
+Dialogue: 0,0:12:55.83,0:13:00.08,BottomCenter,,0,0,0,,D-Doğru ya. Mümkünse gözlerini\Nbir şeyle örtebilir misin?
+Dialogue: 0,0:13:00.75,0:13:02.08,BottomCenter,,0,0,0,,Ha?
+Dialogue: 0,0:13:02.17,0:13:04.04,BottomCenter,,0,0,0,,Nanami, bunun için yanında bir şey var mı?
+Dialogue: 0,0:13:05.21,0:13:08.96,BottomCenter,,0,0,0,,Var. Bunu kullanalım.
+Dialogue: 0,0:13:20.25,0:13:22.08,BottomCenter,,0,0,0,,- Takioto!\N- Kousuke!
+Dialogue: 0,0:13:26.63,0:13:29.46,BottomCenter,,0,0,0,,- Ludie, şunun işini bitirelim!\N- Tamam!
+Dialogue: 0,0:13:41.50,0:13:44.54,BottomCenter,,0,0,0,,Fırtına Çekici!
+Dialogue: 0,0:14:00.63,0:14:01.83,BottomCenter,,0,0,0,,Neredeyim ben?
+Dialogue: 0,0:14:04.04,0:14:06.79,BottomCenter,,0,0,0,,Bu iç çamaşırı olmasa anında\Nölmüştüm.
+Dialogue: 0,0:14:07.96,0:14:09.96,BottomCenter,,0,0,0,,İşe yaramasına sevindim.
+Dialogue: 0,0:14:13.25,0:14:15.08,BottomCenter,,0,0,0,,Demek ödül bu, ha?
+Dialogue: 0,0:14:15.63,0:14:17.88,BottomCenter,,0,0,0,,Büyü taşı olmaması alışılmadık.
+Dialogue: 0,0:14:23.83,0:14:25.08,BottomCenter,,0,0,0,,Sakın yaklaşmayın ona!
+Dialogue: 0,0:14:25.17,0:14:27.13,BottomCenter,,0,0,0,,Ödül kılığına girmiş bir canavar o!
+Dialogue: 0,0:14:31.42,0:14:33.04,BottomCenter,,0,0,0,,Ludie! Yukine!
+Dialogue: 0,0:14:33.13,0:14:35.08,BottomCenter,,0,0,0,,{\i1}Eyvah, bu çok kötü!{\i0}
+Dialogue: 0,0:14:35.17,0:14:38.25,BottomCenter,,0,0,0,,{\i1}Kayganlaştırıcı Mimik, sapık bir canavar,{\i0}
+Dialogue: 0,0:14:38.33,0:14:40.42,BottomCenter,,0,0,0,,{\i1}Kendisini açmaya çalışan herkesi{\i0}\N{\i1}bir anda yutar,{\i0}
+Dialogue: 0,0:14:40.50,0:14:42.04,BottomCenter,,0,0,0,,{\i1}Sonra da diliyle avının her{\i0}\N{\i1}yerini yalayıp durur!{\i0}
+Dialogue: 0,0:14:42.13,0:14:45.25,BottomCenter,,0,0,0,,{\i1}Oyunda sadece hoş bir seksi tuzaktı,{\i0}\N{\i1}ama şimdi hiç sırası değil!{\i0}
+Dialogue: 0,0:14:45.33,0:14:46.96,BottomCenter,,0,0,0,,{\i1}Lanet olsun!{\i0}
+Dialogue: 0,0:14:49.50,0:14:52.88,BottomCenter,,0,0,0,,Güçlü kalmalıyım. Ben gururlu bir elfim.
+Dialogue: 0,0:14:52.96,0:14:58.54,BottomCenter,,0,0,0,,Böyle bir şeye boyun eğmeyeceğim,\NDur. Neden orası? Nasıl,
+Dialogue: 0,0:15:00.75,0:15:02.58,BottomCenter,,0,0,0,,Dayan, seni çekip çıkaracağım!
+Dialogue: 0,0:15:24.17,0:15:25.46,BottomCenter,,0,0,0,,Afrodizyak mı?
+Dialogue: 0,0:15:25.92,0:15:28.46,BottomCenter,,0,0,0,,Bu sıvı hiç tekin gelmedi gözüme.
+Dialogue: 0,0:15:28.54,0:15:29.88,BottomCenter,,0,0,0,,Nanami.
+Dialogue: 0,0:15:43.50,0:15:44.63,BottomCenter,,0,0,0,,Bir kutu mu?
+Dialogue: 0,0:15:52.79,0:15:54.75,BottomCenter,,0,0,0,,{\i1}Güzel, tıpkı oyundaki gibi.{\i0}
+Dialogue: 0,0:15:54.83,0:15:56.67,BottomCenter,,0,0,0,,{\i1}Oyunun başında elde edilen{\i0}\N{\i1}eşyalar arasında,{\i0}
+Dialogue: 0,0:15:56.75,0:15:59.63,BottomCenter,,0,0,0,,{\i1}Bayağı iş görürler ama sonlara{\i0}\N{\i1}doğru pek bir hükmü kalmaz,{\i0}
+Dialogue: 0,0:15:59.71,0:16:00.88,BottomCenter,,0,0,0,,Ne kadar da güçlü.
+Dialogue: 0,0:16:01.17,0:16:05.58,BottomCenter,,0,0,0,,Sayısız zindana girdim ama\Nböylesine iyisini hiç görmedim.
+Dialogue: 0,0:16:05.67,0:16:08.88,BottomCenter,,0,0,0,,{\i1}Ne? Bu yüzükler gerçekten o kadar nadir mi?{\i0}
+Dialogue: 0,0:16:08.96,0:16:11.79,BottomCenter,,0,0,0,,Muazzam güçlerini gerçekten hissedebiliyorum.
+Dialogue: 0,0:16:13.33,0:16:15.83,BottomCenter,,0,0,0,,O zaman Nanami, ateş elementli\Nyüzük senin.
+Dialogue: 0,0:16:15.92,0:16:17.33,BottomCenter,,0,0,0,,Emin misiniz?
+Dialogue: 0,0:16:17.42,0:16:20.29,BottomCenter,,0,0,0,,Evet, sana güveniyorum.
+Dialogue: 0,0:16:20.83,0:16:23.25,BottomCenter,,0,0,0,,Senpai, su elementine yatkın olduğun\Niçin bu yüzük senin.
+Dialogue: 0,0:16:23.33,0:16:24.75,BottomCenter,,0,0,0,,Şey, Takioto?!
+Dialogue: 0,0:16:25.08,0:16:26.88,BottomCenter,,0,0,0,,Rüzgar da elbette Ludie'nin.
+Dialogue: 0,0:16:26.96,0:16:28.21,BottomCenter,,0,0,0,,Bir dakika, Kousuke!
+Dialogue: 0,0:16:28.50,0:16:31.33,BottomCenter,,0,0,0,,Abla, toprak elementi senin işine\Nyarar mı bilmiyorum ama,
+Dialogue: 0,0:16:31.42,0:16:32.75,BottomCenter,,0,0,0,,Bunu senin almanı istiyorum.
+Dialogue: 0,0:16:34.21,0:16:35.79,BottomCenter,,0,0,0,,Ben de şunu alayım.
+Dialogue: 0,0:16:36.25,0:16:37.96,BottomCenter,,0,0,0,,Gerçekten bunu mu istiyorsun?
+Dialogue: 0,0:16:38.04,0:16:40.83,BottomCenter,,0,0,0,,Bunları almamızda gerçekten sorun yok mu?
+Dialogue: 0,0:16:41.33,0:16:45.17,BottomCenter,,0,0,0,,Diğer yüzüklere kıyasla bunda\Nneredeyse hiç güç yok.
+Dialogue: 0,0:16:45.25,0:16:49.83,BottomCenter,,0,0,0,,Doğru olabilir ama ben salım büyüsü\Nkullanamadığım için,
+Dialogue: 0,0:16:49.92,0:16:51.58,BottomCenter,,0,0,0,,Onlardan birini almam resmen\Nhazineye yazık etmek olur.
+Dialogue: 0,0:16:52.17,0:16:56.42,BottomCenter,,0,0,0,,{\i1}Ablamın dediği gibi bu yüzüğün hem{\i0}\N{\i1}nadirliği hem de gücü tartışılır.{\i0}
+Dialogue: 0,0:16:56.83,0:16:59.17,BottomCenter,,0,0,0,,{\i1}Ama benim istediğim buydu.{\i0}
+Dialogue: 0,0:16:59.25,0:17:02.04,BottomCenter,,0,0,0,,{\i1}Hatta mutlaka sahip olmam gereken şey,{\i0}
+Dialogue: 0,0:17:02.13,0:17:05.21,BottomCenter,,0,0,0,,{\i1}Bu yüzüğün "Tuzak Bulma" yeteneği.{\i0}
+Dialogue: 0,0:17:05.29,0:17:07.46,BottomCenter,,0,0,0,,- Kousuke.\N- Efendim?
+Dialogue: 0,0:17:07.54,0:17:09.79,BottomCenter,,0,0,0,,Ben zindanlara girmeyeceğim.
+Dialogue: 0,0:17:16.88,0:17:18.88,BottomCenter,,0,0,0,,Sonunda geri dönebildik.
+Dialogue: 0,0:17:19.25,0:17:22.13,BottomCenter,,0,0,0,,Hiç kolay olmadı ama\Nkarşılığını fazlasıyla aldık.
+Dialogue: 0,0:17:22.21,0:17:23.42,BottomCenter,,0,0,0,,Hadi gidelim.
+Dialogue: 0,0:17:26.50,0:17:28.38,BottomCenter,,0,0,0,,Ayakkabımın bağcığı çözülmüş.
+Dialogue: 0,0:17:28.46,0:17:30.38,BottomCenter,,0,0,0,,- Siz önden gidin.\N- Emin misin?
+Dialogue: 0,0:17:30.46,0:17:32.08,BottomCenter,,0,0,0,,Biz önden gidiyoruz o zaman.
+Dialogue: 0,0:17:32.17,0:17:35.50,BottomCenter,,0,0,0,,İyi ki Nanami'nin dediği gibi\Nyedek kıyafet getirmişiz.
+Dialogue: 0,0:17:35.58,0:17:37.83,BottomCenter,,0,0,0,,Çabuk giyelim şunları.\NÇok havadar hissediyorum.
+Dialogue: 0,0:17:37.92,0:17:39.58,BottomCenter,,0,0,0,,Ben çoktan alıştım bile.
+Dialogue: 0,0:18:05.38,0:18:07.67,BottomCenter,,0,0,0,,- Bir sorun mu var?\N- N-Neden sordun?
+Dialogue: 0,0:18:07.75,0:18:09.13,BottomCenter,,0,0,0,,Hiçbir sorun falan yok.
+Dialogue: 0,0:18:09.21,0:18:12.42,BottomCenter,,0,0,0,,Emin misiniz? Her zamankinden\Nfarklı görünüyorsun.
+Dialogue: 0,0:18:12.50,0:18:14.29,BottomCenter,,0,0,0,,Sadece biraz yoruldum.
+Dialogue: 0,0:18:14.38,0:18:15.50,BottomCenter,,0,0,0,,Birazdan toparlanırım.
+Dialogue: 0,0:18:15.58,0:18:17.63,BottomCenter,,0,0,0,,Peki bunun için ne kullanacaksınız,
+Dialogue: 0,0:18:17.71,0:18:19.25,BottomCenter,,0,0,0,,Ve tam olarak nasıl bir "toparlanma"\Nkastediyorsunuz?
+Dialogue: 0,0:18:21.67,0:18:23.75,BottomCenter,,0,0,0,,Merak etmeyin, Efendim.
+Dialogue: 0,0:18:24.58,0:18:27.46,BottomCenter,,0,0,0,,Bu ikimizin arasında sır olarak kalacak.
+Dialogue: 0,0:18:28.21,0:18:33.21,TopCenter,,0,0,0,,İÇ ÇAMAŞIRI ZİNDANI
+Dialogue: 0,0:18:36.00,0:18:38.00,BottomCenter,,0,0,0,,Nanami-san bugün burada değil mi?
+Dialogue: 0,0:18:38.08,0:18:40.00,BottomCenter,,0,0,0,,Halletmesi gereken bir iş\Nolduğunu söyledi.
+Dialogue: 0,0:18:40.29,0:18:43.29,BottomCenter,,0,0,0,,Bu arada, sınavlara hazır mısın?
+Dialogue: 0,0:18:43.38,0:18:45.04,BottomCenter,,0,0,0,,Evet, sayılır.
+Dialogue: 0,0:18:45.13,0:18:47.42,BottomCenter,,0,0,0,,Yani dönem birincisi olacağım\Nkesin zaten.
+Dialogue: 0,0:18:47.50,0:18:48.67,BottomCenter,,0,0,0,,Gerçekten mi?
+Dialogue: 0,0:18:48.75,0:18:49.88,BottomCenter,,0,0,0,,Peki ya sen?
+Dialogue: 0,0:18:49.96,0:18:51.88,BottomCenter,,0,0,0,,Çoktan hazırım denebilir.
+Dialogue: 0,0:18:51.96,0:18:54.83,BottomCenter,,0,0,0,,Senin gösterdiğin o zindanı\Ntemizleyip duruyorum,
+Dialogue: 0,0:18:54.92,0:18:56.71,BottomCenter,,0,0,0,,Öğrenci konseyindekilerle birlikte.
+Dialogue: 0,0:18:56.79,0:18:58.67,BottomCenter,,0,0,0,,Kulağa harika geliyor.
+Dialogue: 0,0:18:59.08,0:19:00.17,BottomCenter,,0,0,0,,{\i1}İçim rahatladı.{\i0}
+Dialogue: 0,0:19:00.25,0:19:03.00,BottomCenter,,0,0,0,,{\i1}Görünüşe göre öğrenci konseyi{\i0}\N{\i1}rotasında ilerliyor.{\i0}
+Dialogue: 0,0:19:03.08,0:19:04.88,BottomCenter,,0,0,0,,Hepsi senin sayende.
+Dialogue: 0,0:19:04.96,0:19:06.71,BottomCenter,,0,0,0,,Bana bir sürü tüyo verdin.
+Dialogue: 0,0:19:06.79,0:19:09.46,BottomCenter,,0,0,0,,Yok canım, ben pek bir şey yapmadım.
+Dialogue: 0,0:19:09.54,0:19:13.54,BottomCenter,,0,0,0,,İşler yolunda gidiyorsa bu senin\Nkendi çaban ve azmin sayesinde.
+Dialogue: 0,0:19:14.04,0:19:15.50,BottomCenter,,0,0,0,,Öyle mi diyorsun?
+Dialogue: 0,0:19:15.58,0:19:16.79,BottomCenter,,0,0,0,,Öyle diyorum.
+Dialogue: 0,0:19:19.25,0:19:20.33,BottomCenter,,0,0,0,,Sevindim.
+Dialogue: 0,0:19:20.63,0:19:22.50,BottomCenter,,0,0,0,,Gerçekten çok emek veriyorum,
+Dialogue: 0,0:19:22.58,0:19:25.21,BottomCenter,,0,0,0,,Son zamanlarda da işler\Nbayağı yolunda gidiyor.
+Dialogue: 0,0:19:25.29,0:19:27.17,BottomCenter,,0,0,0,,Güçlendiğimi gerçekten\Nhissedebiliyorum.
+Dialogue: 0,0:19:27.50,0:19:29.50,BottomCenter,,0,0,0,,{\i1}Yetenekleri de uyanmaya{\i0}\N{\i1}başlıyor demek.{\i0}
+Dialogue: 0,0:19:29.79,0:19:30.96,BottomCenter,,0,0,0,,{\i1}Ama yine de,{\i0}
+Dialogue: 0,0:19:31.04,0:19:33.17,BottomCenter,,0,0,0,,Gerçi yenilmeye hiç niyetim yok.
+Dialogue: 0,0:19:33.25,0:19:36.33,BottomCenter,,0,0,0,,Alem adamsın. Benim de yenilmeye\Nhiç niyetim yok.
+Dialogue: 0,0:19:41.71,0:19:44.71,BottomCenter,,0,0,0,,{\i1}Benim için bunun hiç şakası yok ama.{\i0}
+Dialogue: 0,0:19:47.50,0:19:49.25,BottomCenter,,0,0,0,,Claris? Senin burada ne işin var?
+Dialogue: 0,0:19:49.33,0:19:52.33,BottomCenter,,0,0,0,,Şey, Marino-sama konuşmak\Nistediğini söyledi.
+Dialogue: 0,0:19:52.42,0:19:55.00,BottomCenter,,0,0,0,,Öğle tatilinizi böldüğüm için\Nkusura bakmayın.
+Dialogue: 0,0:19:59.58,0:20:03.71,BottomCenter,,0,0,0,,Bazılarınızın tahmin ettiği üzere\Nkonu Kou-chan.
+Dialogue: 0,0:20:06.04,0:20:08.21,BottomCenter,,0,0,0,,Aslında Kou-chan'ın bir şeyler\Nplanladığı ortaya çıktı,
+Dialogue: 0,0:20:08.29,0:20:09.38,BottomCenter,,0,0,0,,Hem de akıl almaz bir şey,
+Dialogue: 0,0:20:09.46,0:20:13.13,BottomCenter,,0,0,0,,Son derece tehlikeli ve normalin\Ntamamen dışında bir şey.
+Dialogue: 0,0:20:13.21,0:20:15.04,BottomCenter,,0,0,0,,Bu gerçekten doğru mu?
+Dialogue: 0,0:20:15.46,0:20:18.25,BottomCenter,,0,0,0,,Evet. Sınavları ekip yine de\Ndönem birincisi olmayı planlıyor.
+Dialogue: 0,0:20:18.33,0:20:20.67,BottomCenter,,0,0,0,,Hem de eşi görülmemiş bir rekor kırarak.
+Dialogue: 0,0:20:20.75,0:20:22.67,BottomCenter,,0,0,0,,Böyle bir şey mümkün mü ki?
+Dialogue: 0,0:20:22.75,0:20:24.46,BottomCenter,,0,0,0,,Aslında mümkün.
+Dialogue: 0,0:20:24.54,0:20:26.58,BottomCenter,,0,0,0,,Bunu nasıl yapabilir ki?
+Dialogue: 0,0:20:28.42,0:20:31.75,BottomCenter,,0,0,0,,Hatsumi ile Claris-chan zaten mezun,
+Dialogue: 0,0:20:31.83,0:20:36.08,BottomCenter,,0,0,0,,Yukine-chan da üst sınıf olduğu için\Nmuhtemelen biliyorsunuzdur.
+Dialogue: 0,0:20:36.17,0:20:38.50,BottomCenter,,0,0,0,,Tsukuyomi Büyü Akademisi'ndeki notlarınız,
+Dialogue: 0,0:20:38.58,0:20:41.92,BottomCenter,,0,0,0,,Sınav puanlarınız ve temizlediğiniz\Nen derin zindan katına göre belirlenir.
+Dialogue: 0,0:20:42.00,0:20:44.63,BottomCenter,,0,0,0,,Anladım. O yüzden sınavları ekiyor.
+Dialogue: 0,0:20:44.71,0:20:45.92,BottomCenter,,0,0,0,,Şimdi anlaşıldı.
+Dialogue: 0,0:20:46.00,0:20:47.92,BottomCenter,,0,0,0,,Bu hiç aklıma gelmemişti.
+Dialogue: 0,0:20:49.04,0:20:53.04,BottomCenter,,0,0,0,,- Ama Müdür Hanım, bir sorum var.\N- Nedir?
+Dialogue: 0,0:20:53.13,0:20:56.13,BottomCenter,,0,0,0,,Zindanların puan ağırlığının epey\Nyüksek olduğu doğru,
+Dialogue: 0,0:20:56.21,0:20:59.75,BottomCenter,,0,0,0,,Dolayısıyla on küsur kat temizlemek\Nbirinci olmaya yetecektir.
+Dialogue: 0,0:21:00.13,0:21:02.21,BottomCenter,,0,0,0,,Peki öyleyse neden buna,
+Dialogue: 0,0:21:02.29,0:21:05.67,BottomCenter,,0,0,0,,Son derece tehlikeli ve normalin\Ndışında dediniz?
+Dialogue: 0,0:21:05.75,0:21:07.67,BottomCenter,,0,0,0,,Ben de bunu merak etmiştim.
+Dialogue: 0,0:21:07.75,0:21:10.25,BottomCenter,,0,0,0,,Şu an Kousuke için on küsur kat\Ntemizlemek çocuk oyuncağı olmalı.
+Dialogue: 0,0:21:11.79,0:21:15.25,BottomCenter,,0,0,0,,Mesele şu ki, Kou-chan'ın gözünü\Ndiktiği yer bundan çok daha derin.
+Dialogue: 0,0:21:15.33,0:21:18.58,BottomCenter,,0,0,0,,Efendim gayet rahat bir tavırla,
+Dialogue: 0,0:21:19.00,0:21:20.83,BottomCenter,,0,0,0,,Tek başına "40 katı temizleyeceğini"\Nsöyledi.
+Dialogue: 0,0:21:21.17,0:21:22.58,BottomCenter,,0,0,0,,İnanılmaz!
+Dialogue: 0,0:21:22.67,0:21:24.67,BottomCenter,,0,0,0,,Delilik bu. Resmen intihar!
+Dialogue: 0,0:21:24.75,0:21:27.50,BottomCenter,,0,0,0,,Mantıksız ve düşüncesizce.\NAptal mı bu?
+Dialogue: 0,0:21:27.58,0:21:31.04,BottomCenter,,0,0,0,,Ben de imkansız diyerek\Ngülüp geçtim.
+Dialogue: 0,0:21:31.13,0:21:34.00,BottomCenter,,0,0,0,,O da bana katılıp güldü,
+Dialogue: 0,0:21:34.42,0:21:37.42,BottomCenter,,0,0,0,,Ama gözleri ciddiydi.
+Dialogue: 0,0:21:37.83,0:21:39.92,BottomCenter,,0,0,0,,Efendimin düşünceleri öylesine\Nyüksek bir düzeyde işliyor ki,
+Dialogue: 0,0:21:40.00,0:21:42.00,BottomCenter,,0,0,0,,Bizim kavrayışımızın çok ötesinde.
+Dialogue: 0,0:21:42.00,0:21:52.29,BottomCenter,,0,0,0,,{\an8}Ç.N: Bu mükemmel seriyi çeviren süper çevirmeninizle\Ntanışmak isterseniz discord suncumuza bekleriz.
+Dialogue: 0,0:21:42.08,0:21:45.83,BottomCenter,,0,0,0,,Hatta bambaşka bir boyutta\Ndesek abartmış olmayız.
+Dialogue: 0,0:21:45.92,0:21:48.17,BottomCenter,,0,0,0,,İşte bu yüzden inanıyorum,
+Dialogue: 0,0:21:49.75,0:21:52.29,BottomCenter,,0,0,0,,Efendimin bunu gerçekten de\Nbaşaracağına.
+Dialogue: 0,0:21:52.29,0:22:05.83,BottomCenter,,0,0,0,,{\an8}Ç.N: discord.gg/somesub
+Dialogue: 0,0:21:52.63,0:21:57.63,BottomCenter,,0,0,0,,İşte bu yüzden Nanami-san ile\Nben ona destek olmaya karar verdik.
+Dialogue: 0,0:21:58.21,0:22:01.92,BottomCenter,,0,0,0,,Ben öğretmen olduğum için ona\Nayrıcalık tanıyamam.
+Dialogue: 0,0:22:02.00,0:22:05.83,BottomCenter,,0,0,0,,O yüzden sizlerin elinizden geldiğince\Nona arka çıkmanızı istiyorum.
