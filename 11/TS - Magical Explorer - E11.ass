@@ -1,0 +1,20 @@
+[Script Info]
+Title: pn-SomeSubs - Magical Explorer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.601
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: sign_5312_38__Abyss_of_the_Em,Trebuchet MS,69,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,483,507,156,0
+Style: sign_31124_251_Shape_of_Feeling,Times New Roman,69,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,666,672,735,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:03:41.53,0:03:43.49,sign_5312_38__Abyss_of_the_Em,text,0,0,0,,{\fad(942,1)\fs60\pos(957,927)\3c&H27272D&}"Zümrüt Denizin Uçurumu"
+Dialogue: 0,0:21:38.10,0:21:43.03,sign_31124_251_Shape_of_Feeling,title,0,0,0,,{\pos(957,765)}Duyguların Şekli
