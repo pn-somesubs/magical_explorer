@@ -14,16 +14,11 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: main,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.9,0,2,60,60,69,0
 Style: main - top,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.9,0,8,60,60,69,0
 Style: main - italics,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.9,0,2,60,60,69,0
-Style: main - italics top,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.9,0,8,60,60,69,0
 Style: main - flashback,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.9,0,2,60,60,69,0
-Style: main - flashback - top,Roboto Medium,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,3.9,0,8,60,60,69,0
-Style: sign_8204_57_Night_Sky_Cave,Trebuchet MS,69,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,702,702,156,0
-Style: sign_5312_38__Abyss_of_the_Em,Trebuchet MS,69,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,483,507,156,0
-Style: sign_31124_251_Shape_of_Feeling,Times New Roman,69,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,666,672,735,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:10.00,main - flashback,Marino(ep10),0,0,0,,{\fs40\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} KaranlikPasa\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} RassaX\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:00.00,0:00:10.00,main - flashback,Marino(ep10),0,0,0,,{\fs40\an7\fe162\b1\fad(400,400)\bord2\blur5\4a&HFF&\fnSweetest Cat Ever}\N\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} KaranlikPasa\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} RassaX\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
 Dialogue: 0,0:00:10.74,0:00:14.35,main - flashback,Marino(ep10),0,0,0,,O yüzden elinizden geldiğince\Nona destek olmanızı istiyorum.
 Dialogue: 0,0:00:22.81,0:00:24.16,main,Claris,0,0,0,,Bir şeye mi canınız sıkıldı?
 Dialogue: 0,0:00:25.64,0:00:28.91,main,Claris,0,0,0,,Marino-sama'nın dün söyledikleri\Nyüzünden, değil mi?
@@ -62,7 +57,6 @@ Dialogue: 0,0:01:53.77,0:01:56.76,main,Ludie,0,0,0,,Öyleyse öbür gün boş ol
 Dialogue: 0,0:01:57.85,0:02:01.49,main - italics,Kousuke(M),0,0,0,,Öbür gün kendi zindan koşuma\Nhazırlanmam gerekiyor, o yüzden,
 Dialogue: 0,0:02:02.38,0:02:05.72,main,Kousuke,0,0,0,,Harika, Ludie! Hadi hemen gidelim!
 Dialogue: 0,0:02:06.86,0:02:08.16,main,Ludie,0,0,0,,Hemen şimdi mi?!
-Dialogue: 0,0:03:41.53,0:03:43.49,sign_5312_38__Abyss_of_the_Em,text,0,0,0,,{\fad(942,1)\fs60\pos(957,927)\3c&H27272D&}"Zümrüt Denizin Uçurumu"
 Dialogue: 0,0:03:52.16,0:03:53.83,main,Ludie,0,0,0,,Beklettiğim için özür dilerim, Kousuke.
 Dialogue: 0,0:03:54.91,0:03:56.16,main - italics,Kousuke(M),0,0,0,,Ucuz atlattım.
 Dialogue: 0,0:03:56.16,0:03:58.80,main - italics,Kousuke(M),0,0,0,,Güzelliği neredeyse\Ndizlerimin bağını çözecekti.
@@ -276,7 +270,6 @@ Dialogue: 0,0:21:18.06,0:21:21.46,main,Claris,0,0,0,,Bu yüzden aldığında ço
 Dialogue: 0,0:21:21.46,0:21:36.99,main,Claris,0,0,0,,{\an8}Ç.N: 23.17'de devam ediyor.
 Dialogue: 0,0:21:23.19,0:21:25.62,main,Claris,0,0,0,,Lütfen kendinize güvenin.
 Dialogue: 0,0:21:36.19,0:21:36.99,main,Ludie,0,0,0,,Pekâlâ!
-Dialogue: 0,0:21:38.10,0:21:43.03,sign_31124_251_Shape_of_Feeling,title,0,0,0,,{\pos(957,765)}Duyguların Şekli
 Dialogue: 0,0:23:17.47,0:23:19.59,main,Nanami,0,0,0,,Bunu Hatsumi-sama ile birlikte yaptık.
 Dialogue: 0,0:23:19.59,0:23:21.13,main,Nanami,0,0,0,,Besin değerine özen gösterdik.
 Dialogue: 0,0:23:21.13,0:23:22.79,main,Kousuke,0,0,0,,Teşekkürler, Nanami.
