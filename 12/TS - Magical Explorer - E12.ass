@@ -1,0 +1,45 @@
+[Script Info]
+Title: pn-SomeSubs - Magical Explorer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.709
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: sign_8204_57_Night_Sky_Cave,Trebuchet MS,23,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,234,234,52,0
+Style: sign_450_4_Please_select_a_,Trebuchet MS,17,&H00FFFFFF,&H000000FF,&H00FFDE60,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,235,199,129,0
+Style: sign_690_8_Tsukuyomi_Academ,Trebuchet MS,23,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,147,147,52,0
+Style: sign_35245_386_Reborn_as_a_Side,Times New Roman,25,&H008400DA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0,14,290,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.76,0:00:19.51,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\fad(1,241)\fs11\pos(354,211)\frx10\fry12\frz358.2}Lütfen bir zindan seçin
+Dialogue: 0,0:00:19.51,0:00:20.35,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\fad(1,241)\fs14\pos(329,158)\frx20\fry14\frz357.3}Emin misiniz?
+Dialogue: 0,0:00:21.27,0:00:23.21,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\fs8\b0\i1\frz354.3\frx8\fry6\move(542,94,307,144,1,519)}Öğrenci Kimliği
+Dialogue: 0,0:00:28.77,0:00:31.69,sign_690_8_Tsukuyomi_Academ,TEXT,0,0,0,,{\fad(1510,451)\3c&H262631&\pos(319,311)}Tsukuyomi Akademi Zindanı
+Dialogue: 0,0:02:21.99,0:02:27.00,sign_35245_386_Reborn_as_a_Side,TEXT,0,0,0,,{\move(344,330,340,324,26,4990)}Tsukuyomi Akademi {\c&H050300&}Zindanı
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&HA76362&\fs12\frz19.84\pos(204,154)}Katlanabilir Kamp Matı
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&HA76362&\fs12\frz19.84\pos(298,244)}Kılıfı\Ndâhil
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&HA76362&\fs8\frz19.84\pos(449,194)}Pratik\Ntasarım,\Nkolay açılır
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\frz17.77\pos(327,76)\c&HA98686&\fs12\frz19.84}Ürün ara
+Dialogue: 0,0:03:41.09,0:03:42.55,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&H79443A&\b0\fs14\pos(326,287)\frz19.54}Tamamlandı
+Dialogue: 0,0:03:41.09,0:03:42.55,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\frz17.77\pos(327,76)\c&HA98686&\fs12\frz19.84}Ürün ara
+Dialogue: 0,0:03:41.09,0:03:42.55,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&H927373&\fs12\pos(319,123)\frz17.08}Katlanabilir Kamp Matı
+Dialogue: 0,0:03:42.55,0:03:43.66,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&H70514B&\frz18.03\pos(294,147)}Çok teşekkür ederiz
+Dialogue: 0,0:04:08.27,0:04:09.77,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,480)\fs22\pos(320,314)\3c&H27272D&}10. Kat
+Dialogue: 0,0:05:42.13,0:05:44.49,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(462,480)\fs22\pos(320,314)\3c&H27272D&}11. Kat
+Dialogue: 0,0:06:36.97,0:06:38.98,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,1583)\fs22\3c&H27272D&\pos(316,306)}13. Kat
+Dialogue: 0,0:07:04.36,0:07:07.34,sign_8204_57_Night_Sky_Cave,SIGN,0,0,0,,{\fad(1,873)\fs22\3c&H27272D&\pos(320,310)}20. Kat
+Dialogue: 0,0:08:24.90,0:08:26.92,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(320,310)}21. Kat
+Dialogue: 0,0:08:47.00,0:08:49.02,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}27. Kat
+Dialogue: 0,0:13:00.59,0:13:02.11,sign_8204_57_Night_Sky_Cave,SIGN,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}30. Kat
+Dialogue: 0,0:16:27.59,0:16:29.57,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}31. Kat
+Dialogue: 0,0:20:21.42,0:20:22.92,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}37. Kat
+Dialogue: 0,0:20:48.30,0:20:49.83,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H3D3D3F&\pos(322,311)}38. Kat
+Dialogue: 0,0:20:59.84,0:21:01.28,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(460,1)\fs22\3c&H27272D&\pos(346,311)}39. Kat
+Dialogue: 0,0:21:16.50,0:21:18.02,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,453)\fs22\3c&H2F2F31&\pos(322,316)}40. Kat
