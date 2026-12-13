@@ -1,0 +1,345 @@
+[Script Info]
+Title: pn-SomeSubs - Magical Explorer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.709
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: main,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: main - top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: main - italics,Trebuchet MS,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,18,0
+Style: main - flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: sign_8204_57_Night_Sky_Cave,Trebuchet MS,23,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,234,234,52,0
+Style: sign_450_4_Please_select_a_,Trebuchet MS,17,&H00FFFFFF,&H000000FF,&H00FFDE60,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,235,199,129,0
+Style: sign_690_8_Tsukuyomi_Academ,Trebuchet MS,23,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,147,147,52,0
+Style: sign_35245_386_Reborn_as_a_Side,Times New Roman,25,&H008400DA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0,14,290,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.00,Default,,0,0,0,,{\fs24\an7\fe162\b1\fad(400,400)\bord2\blur5\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} KaranlıkPaşa\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&}Meowtelli\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 9,0:00:13.14,0:00:15.34,main - italics,Kousuke(M),0,0,0,,Bugün birinci sınıflara açılan\Nbir zindan var,
+Dialogue: 9,0:00:15.34,0:00:18.26,main - italics,Kousuke(M),0,0,0,,Tam da sınavların başladığı gün.
+Dialogue: 9,0:00:20.73,0:00:21.76,main - italics,Kousuke(M),0,0,0,,O da,
+Dialogue: 9,0:00:24.40,0:00:26.54,main - italics,Kousuke(M),0,0,0,,Tsukuyomi Akademi Zindanı.
+Dialogue: 9,0:00:33.82,0:00:34.94,main - italics,Kousuke(M),0,0,0,,Kırk kat.
+Dialogue: 9,0:00:35.68,0:00:38.07,main - italics,Kousuke(M),0,0,0,,Eve bir kez bile dönmeden\Nburayı temizleyeceğim.
+Dialogue: 9,0:00:38.07,0:00:42.10,main - italics,Kousuke(M),0,0,0,,Böylece en güçlü olmak için gereken\No nadir eşyayı alabileceğim,
+Dialogue: 9,0:00:45.48,0:00:49.45,main - italics,Kousuke(M),0,0,0,,Başrol kızları mutlu sonlarına\Nulaştırabilmek için!
+Dialogue: 9,0:02:33.07,0:02:35.54,main - italics,Kousuke(M),0,0,0,,Tsukuyomi Büyü Akademisi'ndeki notların,
+Dialogue: 9,0:02:35.91,0:02:39.88,main - italics,Kousuke(M),0,0,0,,Sınav puanların ve zindanda\Ntemizlediğin katlara göre belirlenir.
+Dialogue: 9,0:02:41.39,0:02:45.14,main - italics,Kousuke(M),0,0,0,,Yani yedi günlük sınav döneminde\Nzindanı tamamen temizlersem,
+Dialogue: 9,0:02:45.66,0:02:47.89,main - italics,Kousuke(M),0,0,0,,Sadece o nadir eşyayı değil,
+Dialogue: 9,0:02:47.89,0:02:50.85,main - italics,Kousuke(M),0,0,0,,Dönem birinciliğini de kapabilirim.
+Dialogue: 9,0:02:54.94,0:02:56.84,main - italics,Kousuke(M),0,0,0,,Harita tam hatırladığım gibi.
+Dialogue: 9,0:02:56.84,0:02:59.95,main - italics,Kousuke(M),0,0,0,,Şimdi tek endişelenmem gereken,\Nkarşıma çıkacak canavar türleri.
+Dialogue: 9,0:03:03.29,0:03:05.83,main,Kousuke,0,0,0,,Harika!
+Dialogue: 9,0:03:05.83,0:03:07.06,main,Kousuke,0,0,0,,Bu bir goblin!
+Dialogue: 9,0:03:07.06,0:03:09.47,main,Kousuke,0,0,0,,Mükemmel!
+Dialogue: 9,0:03:10.48,0:03:12.04,main,Kousuke,0,0,0,,Seni seviyorum!
+Dialogue: 9,0:03:16.62,0:03:18.88,main - italics,Kousuke(M),0,0,0,,Çıkan canavarlar da\Nhatırladıklarımla birebir aynı,
+Dialogue: 9,0:03:19.34,0:03:22.18,main - italics,Kousuke(M),0,0,0,,Yani 10. kata kadar resmen\Nkoşu parkuru olacak!
+Dialogue: 9,0:03:22.88,0:03:24.64,main,Ruija,0,0,0,,Başlayabilirsiniz.
+Dialogue: 9,0:03:49.00,0:03:52.74,main,Ruija,0,0,0,,Sınavın ortasında bunu yaparken\Nne düşünüyordun acaba?
+Dialogue: 9,0:03:51.44,0:03:53.70,main - top,GuyA,0,0,0,,Sınavı bile ektiğine inanamıyorum.
+Dialogue: 9,0:03:52.74,0:03:54.15,main,Ruija,0,0,0,,Hey, beni dinliyor musun?
+Dialogue: 9,0:03:53.70,0:03:55.51,main - top,GuyA,0,0,0,,Kafayı yemiş olmalı.
+Dialogue: 9,0:03:54.27,0:04:00.72,main,Ruija,0,0,0,,Nanami-san! Beni dinlemezsen\Nağlamaya başlayacağım!
+Dialogue: 9,0:03:55.96,0:03:59.78,main - top,GuyB,0,0,0,,Sınıfımızda böyle birinin olması\Ntüm hevesimi kaçırıyor.
+Dialogue: 9,0:03:59.78,0:04:02.35,main - top,GirlA,0,0,0,,Ludie-sama'ya kötü örnek olmuyor mu?
+Dialogue: 9,0:04:00.72,0:04:01.57,main,Ruija,0,0,0,,Umurunda değil mi?
+Dialogue: 9,0:04:01.57,0:04:03.07,main,Ruija,0,0,0,,Cidden ağlayacağım bak!
+Dialogue: 9,0:04:02.35,0:04:03.80,main - top,GirlA,0,0,0,,Biraz endişeleniyorum.
+Dialogue: 9,0:04:03.07,0:04:04.80,main,Ruija,0,0,0,,Şaka yapmıyorum!
+Dialogue: 9,0:04:03.80,0:04:05.03,main - top,GuyB,0,0,0,,Gerçekten iflah olmaz biri.
+Dialogue: 9,0:04:05.03,0:04:08.27,main - top,GuyA,0,0,0,,Harbiden ya. Neden bizim sınıfta ki?
+Dialogue: 9,0:04:16.27,0:04:18.15,main,Kousuke,0,0,0,,Yorulmaya başladım.
+Dialogue: 9,0:04:19.30,0:04:22.67,main,Kousuke,0,0,0,,Durmadan koşmanın boss savaşlarından\Ndaha zor olacağını düşünmemiştim.
+Dialogue: 9,0:04:23.14,0:04:27.62,main,Kousuke,0,0,0,,Üstelik oyundan en büyük farkı,\Nkarnımın acıkıyor olması.
+Dialogue: 9,0:04:29.58,0:04:32.04,main,Kousuke,0,0,0,,Oh, süper! Bu Nanami'nin olmalı!
+Dialogue: 9,0:04:32.67,0:04:34.96,main,Kousuke,0,0,0,,Bu da Hatsumi Abla'nın olsa gerek?
+Dialogue: 9,0:04:38.92,0:04:40.09,main - italics,Kousuke(M),0,0,0,,Şaka mı bu?
+Dialogue: 9,0:04:40.09,0:04:41.17,main - italics,Kousuke(M),0,0,0,,Neden?
+Dialogue: 9,0:04:41.17,0:04:42.83,main - italics,Kousuke(M),0,0,0,,Neden bu sandviçlerden,
+Dialogue: 9,0:04:42.83,0:04:46.26,main - italics,Kousuke(M),0,0,0,,Aşırı yoğun bir enerji içeceği\Nkokusu geliyor?
+Dialogue: 9,0:04:55.53,0:04:57.31,main,Kousuke,0,0,0,,Evet! Çok lezzetli!
+Dialogue: 9,0:05:07.52,0:05:09.80,main - italics,Kousuke(M),0,0,0,,Abla sabah insanı değildir ama,
+Dialogue: 0,0:05:09.80,0:05:12.80,main - italics,Kousuke(M),0,0,0,,{\an8}Ç.N: Ne ablalar var
+Dialogue: 9,0:05:09.80,0:05:14.33,main - italics,Kousuke(M),0,0,0,,Benim için mucize eseri erken kalkıp\Nbu sandviçleri hazırlamış.
+Dialogue: 9,0:05:15.37,0:05:16.40,main - italics,Kousuke(M),0,0,0,,Elbette yiyeceğim.
+Dialogue: 9,0:05:16.75,0:05:17.90,main - italics,Kousuke(M),0,0,0,,Başka çarem yok!
+Dialogue: 9,0:05:27.08,0:05:28.23,main,Kousuke,0,0,0,,Nefes alamıyorum!
+Dialogue: 9,0:05:31.94,0:05:34.35,main,Kousuke,0,0,0,,Ne oldu öyle?
+Dialogue: 9,0:05:35.16,0:05:37.04,main,Kousuke,0,0,0,,Hiçbir şey hatırlamıyorum ama,
+Dialogue: 9,0:05:37.52,0:05:40.28,main,Kousuke,0,0,0,,Manam dolup taşıyor!
+Dialogue: 9,0:05:45.04,0:05:47.57,main,Kousuke,0,0,0,,Tuzaklar bu bölgeden itibaren başlıyor.
+Dialogue: 9,0:05:48.55,0:05:51.18,main,Kousuke,0,0,0,,Yeni bir canavar grubu da\Nçıkıyor olmalı.
+Dialogue: 9,0:05:54.76,0:05:56.25,main,Kousuke,0,0,0,,Başka yolu da yoktu gerçi ama,
+Dialogue: 9,0:05:56.95,0:06:00.08,main,Kousuke,0,0,0,,O zindanı iç çamaşırsız temizlemek\Ndoğru kararmış.
+Dialogue: 9,0:06:01.13,0:06:03.30,main,Kousuke,0,0,0,,Bu "Tuzak Bulma" yüzüğüm olmasaydı,
+Dialogue: 9,0:06:04.00,0:06:07.75,main,Kousuke,0,0,0,,40 katı tek başına geçmek,\Nrüyamda bile imkânsız olurdu.
+Dialogue: 9,0:06:17.22,0:06:20.23,main,Kousuke,0,0,0,,İşte geldiler. Bu koboldlar\Ntam bir baş belası.
+Dialogue: 9,0:06:20.97,0:06:22.43,main,Kousuke,0,0,0,,Hem oldukça hızlı hem de zekiler,
+Dialogue: 9,0:06:22.43,0:06:24.72,main,Kousuke,0,0,0,,O yüzden onlardan kaçmak aşırı zor.
+Dialogue: 9,0:06:24.72,0:06:25.62,main,Kousuke,0,0,0,,Ama,
+Dialogue: 9,0:06:31.92,0:06:33.19,main,Kousuke,0,0,0,,Harika.
+Dialogue: 9,0:06:33.19,0:06:35.12,main,Kousuke,0,0,0,,Bu ses büyüsü mühür taşları\Ntıkır tıkır işliyor.
+Dialogue: 9,0:06:44.01,0:06:46.01,main,Kousuke,0,0,0,,Kanlı Yarasaların yuvasına gelmişim bile.
+Dialogue: 9,0:06:46.70,0:06:51.06,main,Kousuke,0,0,0,,Ludie burada olsaydı, rüzgar büyüsüyle\Nonları uçurmasını isterdim.
+Dialogue: 9,0:06:52.22,0:06:52.93,main,Kousuke,0,0,0,,Al bakalım!
+Dialogue: 9,0:06:58.14,0:07:01.98,main,Kousuke,0,0,0,,Of, bu büyü mühür taşları\Nsavaştan kaçınmak için süper ama,
+Dialogue: 9,0:07:01.98,0:07:04.36,main,Kousuke,0,0,0,,Fiyatları akıl almaz derecede pahalı.
+Dialogue: 9,0:07:14.64,0:07:16.37,main,Kousuke,0,0,0,,Gel bakalım, Ork!
+Dialogue: 9,0:07:16.72,0:07:19.63,main,Kousuke,0,0,0,,Uçamayan domuz,\Nsadece sıradan bir domuzdur!
+Dialogue: 9,0:07:26.35,0:07:27.47,main,Kousuke,0,0,0,,Güzel!
+Dialogue: 9,0:07:27.47,0:07:29.34,main,Kousuke,0,0,0,,İki günde 20 katı temizledim!
+Dialogue: 9,0:07:30.34,0:07:32.49,main,Kousuke,0,0,0,,Artık biraz uyusam iyi olur.
+Dialogue: 9,0:07:32.49,0:07:35.59,main,Kousuke,0,0,0,,Yarın büyü parçacığı ve\Neşya toplamaya başlamalıyım.
+Dialogue: 9,0:07:39.72,0:07:43.88,main,Katorina,0,0,0,,Ne? Sınavları ekip akademi\Nzindanına mı girdi?
+Dialogue: 9,0:07:43.88,0:07:44.76,main,Ludie,0,0,0,,Evet.
+Dialogue: 9,0:07:44.76,0:07:46.64,main,Katorina,0,0,0,,Aptal mı bu?
+Dialogue: 9,0:07:47.78,0:07:50.27,main,Iori,0,0,0,,Ama neden böyle bir şey yapsın ki?
+Dialogue: 9,0:07:50.27,0:07:54.38,main,Ludie,0,0,0,,Şey, sadece dönem birincisi\Nolacağını söyledi,
+Dialogue: 9,0:07:54.38,0:07:57.38,main,Ludie,0,0,0,,Hem de tek başına 40 kat temizlemek\Ngibi saçma bir rekor kırarak.
+Dialogue: 9,0:07:58.29,0:08:01.54,main,Katorina,0,0,0,,Aman Tanrım! Gittikçe daha da\Nsaçma bir hâl alıyor!
+Dialogue: 9,0:08:01.54,0:08:02.90,main,Ruija,0,0,0,,Nanami-san!
+Dialogue: 9,0:08:02.90,0:08:05.62,main,Ruija,0,0,0,,Sakın benim adımı kullandığını söyleme!
+Dialogue: 9,0:08:05.62,0:08:08.46,main,Ruija,0,0,0,,Öğretmenler odası kutularla doldu taştı!
+Dialogue: 9,0:08:08.79,0:08:12.43,main,Nanami,0,0,0,,Açacak bir sürü kutu olması\Neğlenceli değil mi?
+Dialogue: 9,0:08:12.43,0:08:14.34,main,Ruija,0,0,0,,Ne saçmalıyorsun sen?
+Dialogue: 9,0:08:14.34,0:08:18.53,main,Ruija,0,0,0,,Diğer öğretmenler bana yine\Nkötü kötü bakacak!
+Dialogue: 9,0:08:18.53,0:08:22.49,main,Nanami,0,0,0,,Müdür Hanım'a onları bizzat sizin\Nsipariş ettiğinizi söylerim.
+Dialogue: 9,0:08:22.49,0:08:24.90,main,Ruija,0,0,0,,O zaman durum daha da beter olur!
+Dialogue: 9,0:08:28.16,0:08:30.99,main,Kousuke,0,0,0,,Demek seksi canavarlar nihayet\Nsahneye çıktı, ha?
+Dialogue: 9,0:08:31.85,0:08:33.64,main,Kousuke,0,0,0,,Üstelik biraz da loli tarzındalar.
+Dialogue: 9,0:08:34.57,0:08:35.28,main,Kousuke,0,0,0,,Al bakalım!
+Dialogue: 9,0:08:38.99,0:08:40.38,main - italics,Kousuke(M),0,0,0,,Ne yazık.
+Dialogue: 9,0:08:40.84,0:08:43.66,main - italics,Kousuke(M),0,0,0,,Canavarları müttefikim yapabilseydim,
+Dialogue: 9,0:08:43.66,0:08:45.93,main - italics,Kousuke(M),0,0,0,,Seni yanıma almakta bir saniye bile\Ntereddüt etmezdim.
+Dialogue: 9,0:08:49.99,0:08:54.48,main - italics,Kousuke(M),0,0,0,,Doğru hatırlıyorsam,\Nburalarda bir yerde olmalı.
+Dialogue: 9,0:08:55.34,0:08:56.16,main - italics,Kousuke(M),0,0,0,,Buldum seni!
+Dialogue: 9,0:09:09.96,0:09:14.36,main - italics,Kousuke(M),0,0,0,,Tüm canavarlardan kaçıyor muyum diye\Nsoracak olursanız, cevap hayır.
+Dialogue: 9,0:09:14.36,0:09:16.36,main - italics,Kousuke(M),0,0,0,,Belli bir sayıda canavar yenmezsem,
+Dialogue: 9,0:09:16.36,0:09:19.35,main - italics,Kousuke(M),0,0,0,,Bir noktadan sonra XP'm\Nilerlemeye yetmeyecek.
+Dialogue: 9,0:09:19.62,0:09:21.41,main - italics,Kousuke(M),0,0,0,,Bunun için en ideal hedef de,
+Dialogue: 9,0:09:22.16,0:09:24.48,main - italics,Kousuke(M),0,0,0,,İşte bu canavar, Knocker!
+Dialogue: 9,0:09:26.58,0:09:28.85,main - italics,Kousuke(M),0,0,0,,Sadece akıl almaz miktarda\Nbüyü parçacığı vermekle kalmıyor,
+Dialogue: 9,0:09:28.85,0:09:31.85,main - italics,Kousuke(M),0,0,0,,Çok nadiren de olsa aşırı değerli\Nbir eşya düşürüyor!
+Dialogue: 9,0:09:41.03,0:09:42.81,main,Kousuke,0,0,0,,Bir dakika, cidden mi?
+Dialogue: 9,0:09:43.55,0:09:45.10,main,Kousuke,0,0,0,,Şimdiden düştü mü?!
+Dialogue: 9,0:09:46.06,0:09:47.55,main,Kousuke,0,0,0,,Yok artık, bu o,
+Dialogue: 9,0:09:47.55,0:09:50.23,main,Kousuke,0,0,0,,Orta seviye ateş büyüsü mühür taşı!
+Dialogue: 9,0:09:50.72,0:09:55.88,main - italics,Kousuke(M),0,0,0,,Speedrun yayınlarımda bana\N"RNG Fiyasko Lordu" derlerdi.
+Dialogue: 9,0:09:55.88,0:09:58.29,main - italics,Kousuke(M),0,0,0,,Bunu ilk seferde düşürmem,
+Dialogue: 9,0:09:58.29,0:09:59.74,main - italics,Kousuke(M),0,0,0,,Bugün şansımın yaver gittiğini gösterir!
+Dialogue: 9,0:10:00.16,0:10:05.75,main,Kousuke,0,0,0,,Bunları dükkânlarda satıyorlar ama,\Ntek bir tanesini bile alamamıştım.
+Dialogue: 9,0:10:06.02,0:10:07.19,main,Kousuke,0,0,0,,Harika!
+Dialogue: 9,0:10:07.19,0:10:08.84,main,Kousuke,0,0,0,,Sıradaki kim?
+Dialogue: 9,0:10:08.84,0:10:10.49,main,Kousuke,0,0,0,,Neredesiniz?
+Dialogue: 9,0:10:10.49,0:10:14.71,main,Kousuke,0,0,0,,Zaman elverdiğince sizi\Navlamaya devam edeceğim!
+Dialogue: 9,0:10:20.78,0:10:22.89,main - italics,Kousuke(M),0,0,0,,Bir türlü düşmüyor.
+Dialogue: 9,0:10:26.22,0:10:30.19,main,Guy3A,0,0,0,,Hey, sınavları eken bir\Nbirinci sınıf varmış.
+Dialogue: 9,0:10:30.19,0:10:33.91,main,Guy3B,0,0,0,,Evet, duydum. Benito'ya kafa tutan\Nçocuk değil mi o?
+Dialogue: 9,0:10:33.91,0:10:36.11,main,Guy3C,0,0,0,,Aynen, yanında hizmetçisi olan.
+Dialogue: 9,0:10:38.55,0:10:43.10,main,Katorina,0,0,0,,Olayın yarısını bile bilmeden\Nne de ukala konuşuyorlar.
+Dialogue: 9,0:10:43.72,0:10:45.08,main,Ludie,0,0,0,,Şey, Yukine-san.
+Dialogue: 9,0:10:45.38,0:10:49.06,main,Ludie,0,0,0,,Tsukuyomi Akademi Zindanı'nın\N40 katı hakkında,
+Dialogue: 9,0:10:49.37,0:10:51.19,main,Yukine,0,0,0,,40 katı temizlemek,
+Dialogue: 9,0:10:51.58,0:10:56.51,main,Yukine,0,0,0,,Tarihteki en hızlı rekor, Shion ve\NFran ile birlikte yaptığımızdır,
+Dialogue: 9,0:10:56.51,0:10:59.29,main,Yukine,0,0,0,,Başkan Monica ve diğerlerinin de\N yardımıyla.
+Dialogue: 9,0:10:59.29,0:11:01.21,main,Yukine,0,0,0,,Bitirmemiz altı ay sürdü.
+Dialogue: 9,0:11:02.07,0:11:05.42,main,Katorina,0,0,0,,Altı mı?! Yarım yıl eder bu!
+Dialogue: 9,0:11:05.42,0:11:08.20,main,Yukine,0,0,0,,Biz yaparken dersler de vardı.
+Dialogue: 9,0:11:08.52,0:11:10.02,main,Yukine,0,0,0,,O yüzden defalarca eve döndük.
+Dialogue: 9,0:11:10.56,0:11:11.60,main,Yukine,0,0,0,,Yine de,
+Dialogue: 9,0:11:11.60,0:11:15.15,main,Yukine,0,0,0,,Önceki rekoru üç ay geliştiren\Nbüyük bir başarıydı.
+Dialogue: 9,0:11:15.33,0:11:18.77,main,Iori,0,0,0,,Kousuke-kun da bunu\Nbir haftada mı yapmaya çalışıyor?
+Dialogue: 9,0:11:18.77,0:11:22.81,main,Yukine,0,0,0,,Evet. Yapmaya çalıştığı şey\Nişte bu kadar sıra dışı,
+Dialogue: 9,0:11:22.81,0:11:24.60,main,Yukine,0,0,0,,Ve üstüne üstlük aşırı zor.
+Dialogue: 9,0:11:26.20,0:11:29.83,main,Katorina,0,0,0,,Hmm. O zaman muhtemelen çuvallayıp\Nyakında geri döner.
+Dialogue: 9,0:11:30.94,0:11:33.35,main,Katorina,0,0,0,,Of, canım tatlı bir şeyler\Nyemek istedi şimdi.
+Dialogue: 9,0:11:33.77,0:11:35.18,main,Katorina,0,0,0,,Hey, senden olsun.
+Dialogue: 9,0:11:35.18,0:11:36.63,main,Iori,0,0,0,,Neden ben ısmarlıyormuşum?!
+Dialogue: 9,0:11:36.89,0:11:40.92,main,Katorina,0,0,0,,Takioto için endişelendiğini\Nsöyleyen sendin.
+Dialogue: 9,0:11:40.92,0:11:43.34,main,Iori,0,0,0,,Ne? Sen de endişeleniyordun!
+Dialogue: 9,0:11:43.34,0:11:44.74,main,Katorina,0,0,0,,Hadi ama.
+Dialogue: 9,0:11:45.54,0:11:48.72,main,Katorina,0,0,0,,Bak, yeni bir parfe çıkmış diyorlar.
+Dialogue: 9,0:11:48.72,0:11:49.60,main,Iori,0,0,0,,Cidden mi?!
+Dialogue: 9,0:11:54.20,0:11:58.06,main,Ludie,0,0,0,,Ama ben yine de Kousuke'nin\Nbaşaracağına inanıyorum.
+Dialogue: 9,0:11:59.71,0:12:00.95,main,Yukine,0,0,0,,Evet, ben de.
+Dialogue: 9,0:12:01.35,0:12:03.37,main,Yukine,0,0,0,,Üstelik çoktan yola çıktı bile.
+Dialogue: 9,0:12:03.72,0:12:05.91,main,Yukine,0,0,0,,Elimizden gelen tek şey ona\Ninanıp beklemek.
+Dialogue: 9,0:12:07.61,0:12:10.87,main - flashback,Kousuke,0,0,0,,Aa, eve mi dönüyorsun?
+Dialogue: 9,0:12:11.18,0:12:14.88,main - flashback,Yukine,0,0,0,,Evet, yine fazla oyalandım.
+Dialogue: 9,0:12:15.42,0:12:18.41,main - flashback,Yukine,0,0,0,,Ama gitmeden önce,\Nsana bir şey sorabilir miyim?
+Dialogue: 9,0:12:18.41,0:12:20.63,main - flashback,Kousuke,0,0,0,,Şey, tabii.
+Dialogue: 9,0:12:20.94,0:12:24.67,main - flashback,Yukine,0,0,0,,Neden kendini bu kadar kolay\Ntehlikeye atıyorsun?
+Dialogue: 9,0:12:24.67,0:12:28.39,main - flashback,Kousuke,0,0,0,,Daha güçlü olmak istediğim\Niçin sanırım.
+Dialogue: 9,0:12:29.83,0:12:31.35,main - flashback,Yukine,0,0,0,,Alemsin.
+Dialogue: 9,0:12:32.07,0:12:36.98,main - flashback,Yukine,0,0,0,,O kadar gözü karasın ki, dönüp dolaşıp\Nhem komik hem de hayranlık verici oluyor.
+Dialogue: 9,0:12:38.30,0:12:39.59,main - flashback,Yukine,0,0,0,,Elini uzatır mısın lütfen?
+Dialogue: 9,0:12:42.00,0:12:43.12,main - flashback,Yukine,0,0,0,,Koruyucu tılsım bu.
+Dialogue: 9,0:12:43.51,0:12:45.29,main - flashback,Yukine,0,0,0,,İçine dua yazılı bir kâğıt koydum.
+Dialogue: 9,0:12:48.95,0:12:52.75,main - flashback,Yukine,0,0,0,,Açıkçası seninle gelmek isterdim.
+Dialogue: 9,0:12:53.16,0:12:55.58,main - flashback,Yukine,0,0,0,,Anlıyor musun? Beni de yanında\Ngötürmeni istedim.
+Dialogue: 9,0:12:57.05,0:12:58.47,main - flashback,Yukine,0,0,0,,Başarılı olman için dua ediyorum.
+Dialogue: 9,0:13:04.51,0:13:07.96,main - italics,Kousuke(M),0,0,0,,30. katın bossu kesinlikle\Nkolay lokma değil.
+Dialogue: 9,0:13:08.52,0:13:10.87,main - italics,Kousuke(M),0,0,0,,Artık tek yumrukta indirebileceğim\Nbir şey değil.
+Dialogue: 9,0:13:19.70,0:13:22.07,main,Kousuke,0,0,0,,İşte buradasın, Clammbon!
+Dialogue: 9,0:13:27.55,0:13:30.24,main,Kousuke,0,0,0,,Orta seviye büyü mühür taşlarının\Netkisi bambaşka!
+Dialogue: 9,0:13:34.21,0:13:36.83,main,Kousuke,0,0,0,,Yengeç olmana rağmen\Nöne doğru mu koşuyorsun?!
+Dialogue: 9,0:13:43.47,0:13:44.43,main,Kousuke,0,0,0,,Çok ağır!
+Dialogue: 9,0:13:44.43,0:13:47.12,main,Kousuke,0,0,0,,Gerçeğinin bu kadar güçlü\Nolduğunu bilmiyordum!
+Dialogue: 9,0:13:49.00,0:13:50.35,main,Kousuke,0,0,0,,Seni pislik!
+Dialogue: 9,0:13:58.75,0:14:01.07,main - italics,Kousuke(M),0,0,0,,Şurası, belki de!
+Dialogue: 9,0:14:14.68,0:14:17.70,main,Kousuke,0,0,0,,İyi ki elimde orta seviye\Nbüyü mühür taşları varmış.
+Dialogue: 9,0:14:18.28,0:14:20.58,main,Kousuke,0,0,0,,Daha fazla olsun isterdim ama,
+Dialogue: 9,0:14:21.20,0:14:23.79,main,Kousuke,0,0,0,,Düşme oranının bu kadar\Nacımasız olacağını beklemiyordum.
+Dialogue: 9,0:14:24.14,0:14:26.10,main,Kousuke,0,0,0,,Neyse, en azından XP kazandım.
+Dialogue: 9,0:14:26.80,0:14:28.05,main,Kousuke,0,0,0,,Ah.
+Dialogue: 9,0:14:30.26,0:14:34.49,main,Kousuke,0,0,0,,İyi ki Nanami'yi dinleyip bir sürü\Niyileştirme eşyası getirmişim.
+Dialogue: 9,0:14:37.52,0:14:40.01,main - flashback,Nanami,0,0,0,,Size bir paket geldi.
+Dialogue: 9,0:14:40.01,0:14:41.86,main - flashback,Kousuke,0,0,0,,Oh, bunu bekliyordum.
+Dialogue: 9,0:14:43.84,0:14:47.09,main - flashback,Nanami,0,0,0,,Gerçekten zindanda mı\Nuyumayı planlıyorsunuz?
+Dialogue: 9,0:14:47.09,0:14:48.77,main - flashback,Kousuke,0,0,0,,Evet, öyle.
+Dialogue: 9,0:14:48.77,0:14:51.07,main - flashback,Nanami,0,0,0,,Öyleyse lütfen bunları alın.
+Dialogue: 9,0:14:53.86,0:14:55.63,main - flashback,Kousuke,0,0,0,,Bu kadarına ihtiyacım var mı?
+Dialogue: 9,0:14:55.63,0:14:57.15,main - flashback,Nanami,0,0,0,,Bunlar anca yeter.
+Dialogue: 9,0:14:57.15,0:14:58.58,main - flashback,Nanami,0,0,0,,Açık konuşayım.
+Dialogue: 9,0:14:58.58,0:15:00.50,main - flashback,Nanami,0,0,0,,Pervasız davranıyorsunuz.
+Dialogue: 9,0:15:01.83,0:15:04.02,main - flashback,Kousuke,0,0,0,,Demek sen de öyle düşünüyorsun.
+Dialogue: 9,0:15:04.02,0:15:05.89,main - flashback,Nanami,0,0,0,,"De" dediğinize göre,
+Dialogue: 9,0:15:05.89,0:15:08.38,main - flashback,Nanami,0,0,0,,Sizin de aynı fikirde olduğunuzu\Nvarsayıyorum.
+Dialogue: 9,0:15:08.97,0:15:11.40,main - flashback,Nanami,0,0,0,,Ah, güzel. İçim rahatladı.
+Dialogue: 9,0:15:12.82,0:15:13.87,main - flashback,Kousuke,0,0,0,,Yani, evet.
+Dialogue: 9,0:15:14.41,0:15:18.31,main - flashback,Nanami,0,0,0,,Tsukuyomi Akademi Zindanı hakkında\Nbiraz araştırma yaptım.
+Dialogue: 9,0:15:19.02,0:15:23.05,main - flashback,Nanami,0,0,0,,Şu anki durumunuzla 30. kat\Nmuhtemelen sınırınız olacaktır.
+Dialogue: 9,0:15:23.05,0:15:25.78,main - flashback,Nanami,0,0,0,,Ondan sonrası epey\Nzorlu geçecektir.
+Dialogue: 9,0:15:26.54,0:15:27.42,main - flashback,Kousuke,0,0,0,,Anlıyorum.
+Dialogue: 9,0:15:28.62,0:15:34.23,main - flashback,Nanami,0,0,0,,Normalde beni de yanınızda götürmenizi\Nzorla isterdim ama,
+Dialogue: 9,0:15:34.23,0:15:36.55,main - flashback,Nanami,0,0,0,,Bu seferlik bunun mümkün\Nolmadığını biliyorum.
+Dialogue: 9,0:15:37.25,0:15:39.27,main - flashback,Nanami,0,0,0,,Lütfen bunu da alın.
+Dialogue: 9,0:15:42.25,0:15:46.55,main - flashback,Nanami,0,0,0,,Ludie-sama yapacağını söyleyince,\Nben de kendim bir tane hazırladım.
+Dialogue: 9,0:15:47.29,0:15:49.00,main - flashback,Nanami,0,0,0,,Şimdi kuşanmak ister misiniz?
+Dialogue: 9,0:15:49.00,0:15:51.51,main - flashback,Kousuke,0,0,0,,Ne, oyunda mıyız şimdi?
+Dialogue: 9,0:15:51.72,0:15:54.82,main - flashback,Nanami,0,0,0,,Kuşanırsanız tüm statlarınız artar.
+Dialogue: 9,0:15:54.82,0:15:56.72,main - flashback,Kousuke,0,0,0,,Oyun kısmını onaylıyorsun yani?
+Dialogue: 9,0:15:58.34,0:16:01.86,main - flashback,Kousuke,0,0,0,,Biliyor musun, hâlâ gitmek istediğim\Nbir sürü zindan var.
+Dialogue: 9,0:16:02.18,0:16:05.04,main - flashback,Kousuke,0,0,0,,Benimle gelir misin?
+Dialogue: 9,0:16:06.01,0:16:07.94,main - flashback,Nanami,0,0,0,,Öyle söylememelisiniz.
+Dialogue: 9,0:16:09.35,0:16:12.17,main - flashback,Nanami,0,0,0,,"Benimle gelir misin" değil.
+Dialogue: 9,0:16:12.17,0:16:14.16,main - flashback,Nanami,0,0,0,,"Benimle gel" demelisiniz.
+Dialogue: 9,0:16:14.98,0:16:17.54,main - flashback,Nanami,0,0,0,,Nereye giderseniz peşinizden gelirim,
+Dialogue: 9,0:16:17.54,0:16:18.78,main - flashback,Nanami,0,0,0,,Ve bana bunu emretmenizi istiyorum.
+Dialogue: 9,0:16:20.12,0:16:21.28,main - flashback,Kousuke,0,0,0,,Anlaşıldı.
+Dialogue: 9,0:16:21.90,0:16:23.59,main - flashback,Kousuke,0,0,0,,Benimle gel, Nanami.
+Dialogue: 9,0:16:24.08,0:16:26.71,main - flashback,Nanami,0,0,0,,Büyük bir memnuniyetle, Efendim.
+Dialogue: 9,0:16:32.55,0:16:36.65,main,Kousuke,0,0,0,,Burası tıpkı Nanami'nin olduğu\Nzindana benziyor.
+Dialogue: 9,0:16:40.48,0:16:43.76,main,Kousuke,0,0,0,,Ses büyüsü mühür taşlarını\Nidareli kullanmak istiyorum ama,
+Dialogue: 9,0:16:43.76,0:16:47.44,main,Kousuke,0,0,0,,Bu kattan itibaren düşmanlar\Nhızla güçleniyor.
+Dialogue: 9,0:16:52.04,0:16:54.47,main,Kousuke,0,0,0,,Daha şimdiden bir sentora çattım!
+Dialogue: 9,0:16:56.83,0:16:57.87,main,Kousuke,0,0,0,,Kahretsin!
+Dialogue: 9,0:17:02.19,0:17:03.20,main,Kousuke,0,0,0,,Dur!
+Dialogue: 9,0:17:03.20,0:17:04.99,main,Kousuke,0,0,0,,Çok hızlılar!
+Dialogue: 9,0:17:04.99,0:17:06.36,main - italics,Kousuke(M),0,0,0,,Neden ben?!
+Dialogue: 9,0:17:06.36,0:17:12.13,main - italics,Kousuke(M),0,0,0,,Eroge RPG'lerde sentorlar genelde\Nseve seve kadına çevrilen canavarlardır!
+Dialogue: 9,0:17:12.13,0:17:16.10,main,Kousuke,0,0,0,,Neden hepsi yaşlı dayı bunların?!
+Dialogue: 9,0:17:27.31,0:17:29.36,main,Kousuke,0,0,0,,Kaçmayı başardım.
+Dialogue: 9,0:17:32.15,0:17:33.86,main,Kousuke,0,0,0,,Bir Harpyia mı?!
+Dialogue: 9,0:17:34.11,0:17:38.07,main - italics,Kousuke(M),0,0,0,,Ah, canavarları müttefikim\Nyapabilseydim keşke.
+Dialogue: 9,0:17:38.07,0:17:40.03,main - italics,Kousuke(M),0,0,0,,Şimdi bunun sırası değil!
+Dialogue: 9,0:17:40.03,0:17:42.70,main - italics,Kousuke(M),0,0,0,,Bu gidişle arkadaşlarını\Nçağıracak ve,
+Dialogue: 9,0:17:45.62,0:17:46.66,main,Kousuke,0,0,0,,Lanet olsun!
+Dialogue: 9,0:17:49.25,0:17:50.63,main,Kousuke,0,0,0,,Kahretsin!
+Dialogue: 9,0:17:50.63,0:17:53.25,main,Kousuke,0,0,0,,Oyunda bunlardan kaçmak kolaydı!
+Dialogue: 9,0:17:53.59,0:17:57.22,main,Kousuke,0,0,0,,Arkadaşlarını çağıran Harpyia'lar\Nçok sinir bozucu!
+Dialogue: 9,0:18:02.60,0:18:04.14,main,Kousuke,0,0,0,,Hâlâ başarabilir miyim?
+Dialogue: 9,0:18:04.47,0:18:06.98,main,Kousuke,0,0,0,,Artık pek emin değilim.
+Dialogue: 9,0:18:07.35,0:18:09.98,main,Kousuke,0,0,0,,İyileştirme eşyalarını sonraya\Nsaklamak istiyordum.
+Dialogue: 9,0:18:19.57,0:18:20.53,main,Kousuke,0,0,0,,Bu Ludie'nin tılsımı.
+Dialogue: 9,0:18:21.12,0:18:22.45,main,Kousuke,0,0,0,,İpleri sökülmüş.
+Dialogue: 9,0:18:25.79,0:18:27.75,main - flashback,Ludie,0,0,0,,Kousuke, elini ver.
+Dialogue: 9,0:18:27.75,0:18:28.33,main - flashback,Kousuke,0,0,0,,Ha?
+Dialogue: 9,0:18:28.67,0:18:30.13,main - flashback,Ludie,0,0,0,,Elini uzat.
+Dialogue: 9,0:18:36.34,0:18:38.63,main - flashback,Ludie,0,0,0,,Demek sınavlar yarın başlıyor.
+Dialogue: 9,0:18:38.63,0:18:40.22,main - flashback,Kousuke,0,0,0,,Evet, öyle.
+Dialogue: 9,0:18:40.51,0:18:42.85,main - flashback,Ludie,0,0,0,,Ama yine de tek başına mı gideceksin?
+Dialogue: 9,0:18:42.85,0:18:43.93,main - flashback,Kousuke,0,0,0,,Elbette.
+Dialogue: 9,0:18:43.93,0:18:46.27,main - flashback,Kousuke,0,0,0,,Bunca zamandır bunun için\Nhazırlık yapıyorum.
+Dialogue: 9,0:18:46.27,0:18:49.31,main - flashback,Ludie,0,0,0,,Hmm, peki. Mantıklı.
+Dialogue: 9,0:18:50.19,0:18:51.40,main - flashback,Ludie,0,0,0,,Al, koruyucu tılsım.
+Dialogue: 9,0:18:51.40,0:18:54.65,main - flashback,Ludie,0,0,0,,Yukine-san bana da nasıl\Nyapılacağını öğretti.
+Dialogue: 9,0:18:55.57,0:18:57.03,main - flashback,Ludie,0,0,0,,Fazla yakından inceleme.
+Dialogue: 9,0:18:57.57,0:19:01.57,main - flashback,Ludie,0,0,0,,Yukine-san'ınkine veya Nanami'ninkine\Nkıyasla epey acemice oldu.
+Dialogue: 9,0:19:03.66,0:19:05.29,main - flashback,Kousuke,0,0,0,,Bunun hiç önemi yok.
+Dialogue: 9,0:19:06.16,0:19:09.66,main - flashback,Kousuke,0,0,0,,Benim için çok değerli bir şey bu,\Nyargılamak saçma olur.
+Dialogue: 9,0:19:10.08,0:19:10.71,main - flashback,Kousuke,0,0,0,,Evet!
+Dialogue: 9,0:19:11.25,0:19:12.46,main - flashback,Kousuke,0,0,0,,Ne kadar da kendine has!
+Dialogue: 9,0:19:13.38,0:19:15.25,main - flashback,Ludie,0,0,0,,Niye öyle söyledin şimdi?!
+Dialogue: 9,0:19:16.00,0:19:17.42,main - flashback,Ludie,0,0,0,,Hem of ya!
+Dialogue: 9,0:19:17.42,0:19:19.97,main - flashback,Ludie,0,0,0,,Neden illa tek başına gitmek zorundasın?
+Dialogue: 9,0:19:19.97,0:19:22.05,main - flashback,Kousuke,0,0,0,,Sadece bu seferlik.
+Dialogue: 9,0:19:22.05,0:19:23.47,main - flashback,Ludie,0,0,0,,Biliyorum!
+Dialogue: 9,0:19:23.47,0:19:25.93,main - flashback,Ludie,0,0,0,,Biliyorum ama hoşuma gitmiyor!
+Dialogue: 9,0:19:25.93,0:19:28.18,main - flashback,Ludie,0,0,0,,Cidden, bunun son olacağına söz ver,
+Dialogue: 9,0:19:28.18,0:19:29.81,main - flashback,Ludie,0,0,0,,Tek başına böyle pervasızca\Nişlere kalkışmayacaksın!
+Dialogue: 9,0:19:30.10,0:19:32.81,main - flashback,Kousuke,0,0,0,,Söz. Bir dahaki sefere\Nseni de davet edeceğim.
+Dialogue: 9,0:19:35.94,0:19:37.78,main - flashback,Ludie,0,0,0,,Hey, Kousuke,
+Dialogue: 0,0:19:38.53,0:19:40.24,main - flashback,Ludie,0,0,0,,{\an8}Ç.N: Noluyor chat
+Dialogue: 9,0:19:38.53,0:19:40.24,main - flashback,Ludie,0,0,0,,Arkanı dön.
+Dialogue: 9,0:19:41.74,0:19:42.49,main - flashback,Kousuke,0,0,0,,Peki?
+Dialogue: 9,0:19:49.20,0:19:50.29,main - flashback,Ludie,0,0,0,,Kousuke,
+Dialogue: 9,0:19:50.83,0:19:51.87,main - flashback,Kousuke,0,0,0,,Ne oldu?
+Dialogue: 9,0:19:52.46,0:19:54.67,main - flashback,Ludie,0,0,0,,Duyduğuma göre,
+Dialogue: 9,0:19:54.67,0:19:57.21,main - flashback,Ludie,0,0,0,,Şehir merkezinde yeni bir\Nramenci açılmış.
+Dialogue: 9,0:19:57.63,0:19:59.38,main - flashback,Ludie,0,0,0,,Bana bir kâse ısmarlasan iyi edersin.
+Dialogue: 9,0:19:59.38,0:20:02.01,main - flashback,Kousuke,0,0,0,,T-Tabii, anlaştık.
+Dialogue: 9,0:20:09.10,0:20:10.18,main - flashback,Ludie,0,0,0,,Elinden geleni yap!
+Dialogue: 9,0:20:16.02,0:20:19.82,main - flashback,Kousuke,0,0,0,,Elimden geleni yapayım bari!
+Dialogue: 9,0:20:25.41,0:20:27.33,main - italics,Kousuke(M),0,0,0,,Yeniden savaşmaya hazırım!
+Dialogue: 9,0:20:30.29,0:20:31.33,main,Kousuke,0,0,0,,Afiyet olsun!
+Dialogue: 9,0:20:37.88,0:20:41.67,main - italics,Kousuke(M),0,0,0,,Eşyalarımı bol keseden harcayınca,
+Dialogue: 9,0:20:41.67,0:20:46.80,main - italics,Kousuke(M),0,0,0,,Harpyia'ları alt etmek o kadar kolay ki,\Naz önce neden zorlandığıma şaştım.
+Dialogue: 9,0:20:50.56,0:20:52.60,main - italics,Kousuke(M),0,0,0,,Sanki bir oyunun içindeymişim gibiydi.
+Dialogue: 9,0:20:52.60,0:20:54.48,main - italics,Kousuke(M),0,0,0,,Tuhaf bir trans hâlindeydim,
+Dialogue: 9,0:20:55.56,0:20:58.27,main - italics,Kousuke(M),0,0,0,,Ve zihnim nedensiz yere berrak\Nve keskin çalışıyordu.
+Dialogue: 9,0:21:02.24,0:21:05.03,main - italics,Kousuke(M),0,0,0,,Farkına bile varmadan 39. kata\Nulaşmıştım.
+Dialogue: 9,0:21:05.36,0:21:07.49,main - italics,Kousuke(M),0,0,0,,Hiçbir savaşta kıl payı kurtulmadım ama,
+Dialogue: 9,0:21:07.82,0:21:10.66,main - italics,Kousuke(M),0,0,0,,Elimde sadece son iki\Nbüyü mühür taşı kaldı.
+Dialogue: 9,0:21:11.74,0:21:15.67,main - italics,Kousuke(M),0,0,0,,Ama geriye sadece tek bir kat kaldı.
+Dialogue: 9,0:21:45.90,0:21:49.49,main - italics,Kousuke(M),0,0,0,,Bir meleğe benziyor, ha.
+Dialogue: 9,0:21:50.28,0:21:52.16,main - italics,Kousuke(M),0,0,0,,Nihayet onu görebildim.
+Dialogue: 9,0:21:54.54,0:22:00.00,main - italics,Kousuke(M),0,0,0,,Buraya tek başına ulaştığında\Nortaya çıkan gizli boss,
+Dialogue: 9,0:22:00.50,0:22:01.59,main - italics,Kousuke(M),0,0,0,,Hem de bir kez bile ışınlanıp çıkmadan.
+Dialogue: 9,0:22:06.26,0:22:09.09,main,Kousuke,0,0,0,,Tanıştığımıza memnun oldum, Icarus!
+Dialogue: 0,0:00:18.76,0:00:19.51,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\fad(1,241)\fs11\pos(354,211)\frx10\fry12\frz358.2}Lütfen bir zindan seçin
+Dialogue: 0,0:00:19.51,0:00:20.35,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\fad(1,241)\fs14\pos(329,158)\frx20\fry14\frz357.3}Emin misiniz?
+Dialogue: 0,0:00:21.27,0:00:23.21,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\fs8\b0\i1\frz354.3\frx8\fry6\move(542,94,307,144,1,519)}Öğrenci Kimliği
+Dialogue: 0,0:00:28.77,0:00:31.69,sign_690_8_Tsukuyomi_Academ,TEXT,0,0,0,,{\fad(1510,451)\3c&H262631&\pos(319,311)}Tsukuyomi Akademi Zindanı
+Dialogue: 0,0:02:21.99,0:02:27.00,sign_35245_386_Reborn_as_a_Side,TEXT,0,0,0,,{\move(344,330,340,324,26,4990)}Tsukuyomi Akademi {\c&H050300&}Zindanı
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&HA76362&\fs12\frz19.84\pos(204,154)}Katlanabilir Kamp Matı
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&HA76362&\fs12\frz19.84\pos(298,244)}Kılıfı\Ndâhil
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&HA76362&\fs8\frz19.84\pos(449,194)}Pratik\Ntasarım,\Nkolay açılır
+Dialogue: 0,0:03:40.45,0:03:41.09,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\frz17.77\pos(327,76)\c&HA98686&\fs12\frz19.84}Ürün ara
+Dialogue: 0,0:03:41.09,0:03:42.55,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&H79443A&\b0\fs14\pos(326,287)\frz19.54}Tamamlandı
+Dialogue: 0,0:03:41.09,0:03:42.55,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\frz17.77\pos(327,76)\c&HA98686&\fs12\frz19.84}Ürün ara
+Dialogue: 0,0:03:41.09,0:03:42.55,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&H927373&\fs12\pos(319,123)\frz17.08}Katlanabilir Kamp Matı
+Dialogue: 0,0:03:42.55,0:03:43.66,sign_450_4_Please_select_a_,TEXT,0,0,0,,{\c&H70514B&\frz18.03\pos(294,147)}Çok teşekkür ederiz
+Dialogue: 0,0:04:08.27,0:04:09.77,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,480)\fs22\pos(320,314)\3c&H27272D&}10. Kat
+Dialogue: 0,0:05:42.13,0:05:44.49,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(462,480)\fs22\pos(320,314)\3c&H27272D&}11. Kat
+Dialogue: 0,0:06:36.97,0:06:38.98,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,1583)\fs22\3c&H27272D&\pos(316,306)}13. Kat
+Dialogue: 0,0:07:04.36,0:07:07.34,sign_8204_57_Night_Sky_Cave,SIGN,0,0,0,,{\fad(1,873)\fs22\3c&H27272D&\pos(320,310)}20. Kat
+Dialogue: 0,0:08:24.90,0:08:26.92,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(320,310)}21. Kat
+Dialogue: 0,0:08:47.00,0:08:49.02,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}27. Kat
+Dialogue: 0,0:13:00.59,0:13:02.11,sign_8204_57_Night_Sky_Cave,SIGN,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}30. Kat
+Dialogue: 0,0:16:27.59,0:16:29.57,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}31. Kat
+Dialogue: 0,0:20:21.42,0:20:22.92,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H27272D&\pos(322,311)}37. Kat
+Dialogue: 0,0:20:48.30,0:20:49.83,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,498)\fs22\3c&H3D3D3F&\pos(322,311)}38. Kat
+Dialogue: 0,0:20:59.84,0:21:01.28,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(460,1)\fs22\3c&H27272D&\pos(346,311)}39. Kat
+Dialogue: 0,0:21:16.50,0:21:18.02,sign_8204_57_Night_Sky_Cave,TEXT,0,0,0,,{\fad(1,453)\fs22\3c&H2F2F31&\pos(322,316)}40. Kat
