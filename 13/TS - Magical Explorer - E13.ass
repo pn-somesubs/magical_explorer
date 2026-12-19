@@ -1,0 +1,25 @@
+[Script Info]
+Title: pn-SomeSubs - Magical Explorer
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 640
+PlayResY: 360
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: sign_35245_386_Reborn_as_a_Side,Times New Roman,25,&H008400DA,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,2,0,14,290,0
+Style: sign_22491_139_Student_Rankings,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,187,187,52,0
+Style: sign_23719_153_New_Students_Pra,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,174,174,52,0
+Style: sign_23803_154_Written_Exam____,Trebuchet MS,16,&H00FFFFFF,&H000000FF,&H00131319,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,156,0,262,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:15:38.05,0:15:40.56,sign_22491_139_Student_Rankings,TEXT,0,0,0,,{\fad(470,1)\fs18\3c&H1F1F1F&\pos(321.778,312.444)}Öğrenci Sıralaması Duyurusu
+Dialogue: 0,0:16:29.27,0:16:32.11,sign_23719_153_New_Students_Pra,TEXT,0,0,0,,{\fad(1,495)\c&H212121&\pos(319.111,130.222)}Yeni Öğrenciler Uygulamalı Sınavı
+Dialogue: 0,0:16:32.76,0:16:36.07,sign_23803_154_Written_Exam____,TEXT,0,0,0,,{\fs12\pos(440.555,74.889)}Yazılı Sınav | Uygulamalı Sınav | Toplam Puan | Geçilen Kat
+Dialogue: 0,0:16:41.27,0:16:43.69,sign_23803_154_Written_Exam____,TEXT,0,0,0,,{\pos(322.333,31.333)}Geçilen Kat
+Dialogue: 0,0:22:04.01,0:22:10.01,sign_35245_386_Reborn_as_a_Side,TEXT,0,0,0,,{\blur1\move(326.333,115.333,326.333,131.333,21,5985)\c&H910EDC&}En Güçlü{\c&H050300&} Olacak Adam
